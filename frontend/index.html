@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Актив молодежи ППК «ВСК»: стажировки и практика для студентов и молодых специалистов, мероприятия, наставничество и карьера в военном строительстве.">
+<meta property="og:title" content="Актив молодежи ППК «ВСК»">
+<meta property="og:description" content="Стажировки, практика и наставничество для молодых специалистов 18–35 лет.">
+<meta name="theme-color" content="#152A47">
+<meta name="color-scheme" content="light">
+<title>Актив молодежи ППК «ВСК» — стажировки, практика, карьера</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23152A47'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='bold' fill='white' text-anchor='middle'%3EВ%3C/text%3E%3C/svg%3E">
+<style>
+/* ================= ПЕРЕМЕННЫЕ ТЕМЫ ================= */
+:root{
+  --navy:#152A47; --navy-2:#1E3A5F; --navy-3:#27496D;
+  --accent:#2E8FC7; --accent-2:#1F76A8; --accent-soft:#E3F1FA;
+  --bg:#FFFFFF; --bg-alt:#F3F5F8; --surface:#FFFFFF;
+  --text:#1B2735; --muted:#5C6B7C; --border:#D9DFE7;
+  --ok:#2E7D4F; --ok-soft:#E4F3EA;
+  --err:#C0392B; --err-soft:#FBEAE7;
+  --radius:8px; --radius-sm:6px;
+  --shadow:0 6px 24px rgba(21,42,71,.08);
+  --shadow-lg:0 14px 44px rgba(21,42,71,.18);
+  --header-h:72px; --container:1180px; --fs-base:16px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+/* ================= БАЗА ================= */
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--navy-3) var(--bg-alt)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg-alt)}
+::-webkit-scrollbar-thumb{background:var(--navy-3);border-radius:6px;border:2px solid var(--bg-alt)}
+::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+html{font-size:var(--fs-base);scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.55}
+main{scroll-margin-top:var(--header-h)}
+img{max-width:100%;display:block}
+a{color:var(--accent-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em;color:var(--navy);letter-spacing:-.01em}
+h1{font-size:2.6rem}h2{font-size:1.9rem}h3{font-size:1.15rem}
+p{margin:0 0 1em}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+.section{padding:72px 0;scroll-margin-top:calc(var(--header-h) + 10px)}
+.section.alt{background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);margin-bottom:10px}
+.kicker::before{content:"";width:26px;height:2px;background:var(--accent)}
+.section-sub{color:var(--muted);max-width:640px;margin:0 0 28px}
+.section-head{margin-bottom:26px}
+[hidden]{display:none !important}
+/* ================= АВАРИЙНЫЙ БАННЕР ================= */
+#fatal{position:fixed;top:var(--header-h);left:0;right:0;z-index:90;background:var(--err-soft);border-bottom:1px solid #EFC7C0;color:var(--err);padding:10px 20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:.85rem}
+#fatal button{background:var(--err);color:#fff;border:none;border-radius:5px;padding:6px 12px;font-size:.8rem;font-weight:600;cursor:pointer}
+/* ================= КНОПКИ ================= */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:var(--radius-sm);border:1px solid transparent;font-size:.92rem;font-weight:600;cursor:pointer;transition:.18s;line-height:1.2;text-decoration:none;white-space:nowrap}
+.btn svg{flex:none}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2);color:#fff}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-2);color:#fff}
+.btn-outline{background:transparent;color:var(--navy);border-color:var(--border)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent-2)}
+.btn-ghost{background:transparent;color:var(--muted);border-color:transparent}
+.btn-ghost:hover{color:var(--navy);background:var(--bg-alt)}
+.btn-danger{background:var(--err-soft);color:var(--err)}
+.btn-danger:hover{background:var(--err);color:#fff}
+.btn-sm{padding:7px 12px;font-size:.82rem}
+.btn-icon{padding:8px;width:36px;height:36px;position:relative}
+.btn-block{width:100%}
+/* ================= ШАПКА ================= */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--border);transition:box-shadow .2s}
+.site-header.scrolled{box-shadow:var(--shadow)}
+.header-in{height:var(--header-h);display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.brand:hover{color:var(--navy)}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-size:.95rem;letter-spacing:.02em}
+.brand-txt span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.site-nav{display:flex;gap:2px;margin-left:auto}
+.site-nav a{padding:8px 11px;border-radius:var(--radius-sm);font-size:.88rem;font-weight:600;color:var(--text)}
+.site-nav a:hover{background:var(--bg-alt);color:var(--navy)}
+.site-nav a.active{color:var(--accent-2);background:var(--accent-soft)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.admin-dot{display:none;position:absolute;top:5px;right:5px;width:9px;height:9px;border-radius:50%;background:var(--ok);border:2px solid var(--surface)}
+body.admin-mode .admin-dot{display:block}
+.burger{display:none;background:none;border:1px solid var(--border);border-radius:var(--radius-sm);width:40px;height:40px;cursor:pointer;color:var(--navy);align-items:center;justify-content:center}
+/* ================= HERO ================= */
+.hero{padding:64px 0 72px;position:relative;background:
+  radial-gradient(900px 420px at 88% -12%, var(--accent-soft), transparent 62%),
+  repeating-linear-gradient(0deg, rgba(21,42,71,.035) 0 1px, transparent 1px 56px),
+  repeating-linear-gradient(90deg, rgba(21,42,71,.035) 0 1px, transparent 1px 56px),
+  linear-gradient(180deg,var(--bg-alt),var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.hero-grid>div{animation:fadeUp .55s .05s both}
+.hero-grid>aside{animation:fadeUp .55s .2s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero h1{margin-bottom:14px}
+.hero .lead{font-size:1.12rem;color:var(--muted);max-width:560px;margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.hero-chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:.76rem;font-weight:600;padding:5px 12px;border-radius:20px;background:var(--surface);border:1px solid var(--border);color:var(--muted)}
+.hero-card{background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 70%,var(--navy-3) 100%);color:#DCE6F2;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.hero-card::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border:34px solid rgba(255,255,255,.05);border-radius:50%}
+.hero-card h3{color:#fff;font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em}
+.hero-card p{font-size:.92rem;color:#B9C8DB}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius-sm);padding:14px}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.76rem;color:#9FB2C8;text-transform:uppercase;letter-spacing:.05em}
+/* ================= О ДВИЖЕНИИ ================= */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.about-body h3{margin-top:22px}
+.about-body h3:first-child{margin-top:0}
+.about-body ol,.about-body ul{margin:0 0 1em;padding-left:22px}
+.about-body li{margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:.18s}
+.tile:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.tile svg{color:var(--accent-2);margin-bottom:10px}
+.tile h4{margin:0 0 6px;font-size:.98rem}
+.tile p{margin:0;font-size:.84rem;color:var(--muted)}
+/* ================= АФИША (исправлено: резиновая сетка без переполнения) ================= */
+.af-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:26px;align-items:start}
+.af-grid>*{min-width:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;min-width:0}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.cal-title{font-weight:700;color:var(--navy);font-size:1.02rem;min-width:0;overflow-wrap:anywhere}
+.cal-nav{display:flex;gap:6px;flex:none;margin-left:auto}
+.cal-week,.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal-week span{text-align:center;font-size:.7rem;font-weight:700;color:var(--muted);text-transform:uppercase;padding:4px 0;min-width:0}
+.cal-d{position:relative;aspect-ratio:1;width:100%;min-width:0;padding:0;border:1px solid transparent;background:var(--bg-alt);border-radius:var(--radius-sm);font-size:.86rem;color:var(--text);cursor:pointer;transition:.15s}
+.cal-d:hover{border-color:var(--accent)}
+.cal-d.empty{background:transparent;cursor:default;border:none}
+.cal-d.today{border-color:var(--accent);font-weight:700}
+.cal-d.sel{background:var(--navy);color:#fff;font-weight:700}
+.cal-dot{position:absolute;left:50%;transform:translateX(-50%);bottom:5px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.cal-d.sel .cal-dot{background:#fff}
+.cal-day-list{margin-top:16px;border-top:1px solid var(--border);padding-top:14px;min-width:0}
+.cal-day-list h4{font-size:.86rem;margin:0 0 10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.cal-mini{display:flex;flex-direction:column;gap:8px;min-width:0}
+.cal-mini button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius-sm);padding:9px 12px;cursor:pointer;font-size:.86rem;color:var(--text);min-width:0}
+.cal-mini button:hover{border-color:var(--accent)}
+.cal-mini button span{min-width:0;overflow-wrap:anywhere}
+.cal-mini time{font-weight:700;color:var(--accent-2);flex:none}
+.af-list{display:flex;flex-direction:column;gap:12px;min-width:0}
+.af-item{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;cursor:pointer;transition:.18s;text-align:left;width:100%;max-width:100%;min-width:0;font-size:1rem}
+.af-item:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-1px)}
+.af-date{flex:none;width:62px;text-align:center;background:var(--accent-soft);border-radius:var(--radius-sm);padding:8px 4px}
+.af-date b{display:block;font-size:1.35rem;color:var(--navy);line-height:1}
+.af-date span{font-size:.72rem;text-transform:uppercase;color:var(--accent-2);font-weight:700}
+.af-info{flex:1 1 auto;min-width:0}
+.af-info b{display:block;color:var(--navy);margin-bottom:3px;overflow-wrap:anywhere}
+.af-meta{font-size:.8rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;min-width:0}
+.af-meta span{overflow-wrap:anywhere}
+.tag{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-2);background:var(--accent-soft);padding:3px 9px;border-radius:12px;white-space:nowrap}
+.af-item .tag{margin-left:auto;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+/* ================= МЕРОПРИЯТИЯ ================= */
+.ev-toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
+.filters{display:flex;gap:6px;background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius-sm);padding:4px}
+.filters button{border:none;background:transparent;padding:7px 14px;border-radius:5px;font-size:.85rem;font-weight:600;color:var(--muted);cursor:pointer}
+.filters button.active{background:var(--navy);color:#fff}
+.ev-search{flex:1;min-width:200px;max-width:320px;padding:9px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:.9rem;font-family:inherit;background:var(--surface);color:var(--text)}
+.ev-search:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.ev-count{margin-left:auto;font-size:.84rem;color:var(--muted)}
+.ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ev-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.18s;min-width:0}
+.ev-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#C4CEDA}
+.ev-img{position:relative;aspect-ratio:16/9;background:var(--navy)}
+.ev-img img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:4px 10px;border-radius:12px}
+.badge.up{background:var(--accent);color:#fff}
+.badge.past{background:rgba(27,39,53,.75);color:#fff}
+.ev-body{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1;min-width:0}
+.ev-date{display:flex;align-items:center;gap:7px;font-size:.82rem;font-weight:600;color:var(--accent-2)}
+.ev-body h3{margin:0;font-size:1.04rem;overflow-wrap:anywhere}
+.ev-desc{font-size:.86rem;color:var(--muted);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ev-foot{margin-top:auto;display:flex;align-items:center;gap:8px;padding-top:6px;flex-wrap:wrap}
+.admin-only{display:none !important}
+body.admin-mode .admin-only{display:inline-flex !important}
+.card-actions{display:flex;gap:6px;margin-left:auto}
+/* ================= КОМАНДА ================= */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:stretch}
+.tm-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 18px 18px;text-align:center;transition:.18s;position:relative;display:flex;flex-direction:column;align-items:center;min-width:0}
+.tm-card:hover{box-shadow:var(--shadow);border-color:#C4CEDA;transform:translateY(-2px)}
+.tm-photo{display:block;width:104px;height:104px;border-radius:50%;overflow:hidden;margin:0 auto 14px;border:3px solid var(--accent-soft);flex:none;background:var(--bg-alt);transition:.2s}
+.tm-card:hover .tm-photo{border-color:var(--accent);transform:scale(1.03)}
+.tm-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.tm-card h3{font-size:.97rem;margin:0 0 6px;overflow-wrap:anywhere}
+.tm-age{display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent-2);background:var(--accent-soft);border-radius:12px;padding:2px 10px;margin-bottom:8px}
+.tm-role{font-size:.83rem;color:var(--muted);margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tm-dept{font-size:.74rem;color:#8B98A8;margin:0 0 4px}
+.tm-lead{display:inline-block;font-size:.64rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ok);background:var(--ok-soft);border-radius:10px;padding:2px 9px;margin-bottom:7px}
+.tm-actions{position:absolute;top:10px;right:10px;display:flex;gap:5px}
+.tm-foot{margin-top:auto;display:flex;gap:8px;justify-content:center;align-items:center;padding-top:12px;flex-wrap:wrap}
+.pd-photo{display:block;width:132px;height:132px;border-radius:50%;overflow:hidden;margin:0 auto 14px;border:4px solid var(--accent-soft);background:var(--bg-alt)}
+.pd-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.pd-head{text-align:center;margin-bottom:16px}
+.pd-head h3{margin:0 0 6px;font-size:1.2rem}
+/* ================= СТАЖИРОВКА ================= */
+.in-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+.dir-list{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.dir-item{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 16px;font-size:.9rem;min-width:0}
+.dir-item b{color:var(--navy);min-width:0;overflow-wrap:anywhere}
+.dir-slots{margin-left:auto;flex:none;font-size:.76rem;font-weight:700;color:var(--ok);background:var(--ok-soft);padding:3px 10px;border-radius:12px;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;font-size:.88rem;color:var(--muted)}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+/* ================= ФОРМЫ ================= */
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.82rem;font-weight:600;color:var(--navy);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:.92rem;font-family:inherit;color:var(--text);background:var(--surface);transition:.15s}
+.field textarea{resize:vertical;min-height:88px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.field .invalid{border-color:var(--err) !important}
+.f-err{display:block;font-size:.76rem;color:var(--err);margin-top:4px}
+.f-err:empty{display:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.8rem;color:var(--muted);margin:4px 0 16px}
+.consent input{margin-top:3px;accent-color:var(--accent)}
+.form-note{font-size:.76rem;color:var(--muted);margin-top:12px}
+.success-box{text-align:center;padding:26px 10px}
+.success-box svg{color:var(--ok);margin:0 auto 12px}
+.success-box .btn{margin:4px}
+.pass-wrap{display:block;position:relative}
+.pass-wrap input{padding-right:44px}
+.pass-toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--muted);cursor:pointer;padding:6px;display:inline-flex;border-radius:5px}
+.pass-toggle:hover{color:var(--accent-2);background:var(--accent-soft)}
+.login-status{display:block;margin-top:10px;font-size:.8rem;color:var(--muted);min-height:1.2em}
+.login-status.ok{color:var(--ok);font-weight:600}
+.login-status.warn{color:var(--err);font-weight:600}
+.img-up{display:flex;gap:14px;align-items:center}
+.img-prev{display:block;width:110px;height:74px;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--border);flex:none;background:var(--bg-alt)}
+.img-prev img{width:100%;height:100%;object-fit:cover;display:block}
+.img-prev.round{width:84px;height:84px;border-radius:50%}
+.file-label{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px dashed var(--border);border-radius:var(--radius-sm);font-size:.82rem;font-weight:600;color:var(--accent-2);cursor:pointer}
+.file-label:hover{border-color:var(--accent)}
+.file-label input{display:none}
+/* ================= АДМИНКА ================= */
+.adm-gate{max-width:430px;margin:0 auto}
+.adm-hint{font-size:.8rem;color:var(--muted);background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px 14px;margin-top:14px}
+.adm-hint code{background:var(--accent-soft);color:var(--accent-2);padding:1px 7px;border-radius:5px;font-weight:700;font-family:inherit}
+.login-lock{width:52px;height:52px;border-radius:50%;background:var(--accent-soft);color:var(--accent-2);display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+@keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(3px)}30%,50%,70%{transform:translateX(-5px)}40%,60%{transform:translateX(5px)}}
+.shake{animation:shake .45s}
+.adm-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.adm-status{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--ok);background:var(--ok-soft);padding:6px 14px;border-radius:16px}
+.adm-stat{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:6px 13px}
+.adm-stat b{color:var(--navy);font-size:.92rem}
+.adm-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--border);margin-bottom:22px}
+.adm-tab{border:none;background:none;padding:10px 16px;font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;display:inline-flex;gap:8px;align-items:center}
+.adm-tab:hover{color:var(--navy)}
+.adm-tab.active{color:var(--accent-2);border-bottom-color:var(--accent)}
+.count-badge{background:var(--err);color:#fff;font-size:.68rem;font-weight:700;border-radius:10px;padding:1px 7px}
+.adm-input{padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:.85rem;font-family:inherit;background:var(--surface);color:var(--text)}
+.adm-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.adm-toolbar .adm-input[type=search]{flex:0 1 230px;min-width:150px}
+.adm-count{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.table-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:680px}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--bg-alt);padding:11px 14px;border-bottom:1px solid var(--border)}
+td{padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tbody tr{transition:background .12s}
+tbody tr:hover{background:#FAFBFD}
+.t-thumb{width:52px;height:36px;border-radius:5px;object-fit:cover;display:block}
+.t-thumb.round{width:38px;height:38px;border-radius:50%}
+.t-title{font-weight:600;color:var(--navy)}
+.t-sub{font-size:.76rem;color:var(--muted)}
+.t-actions{display:flex;gap:6px;justify-content:flex-end}
+.status-sel{padding:5px 8px;border:1px solid var(--border);border-radius:5px;font-size:.8rem;background:var(--surface);font-family:inherit}
+.empty{padding:34px;text-align:center;color:var(--muted);font-size:.9rem}
+.adm-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.wysiwyg-bar{display:flex;gap:5px;margin-bottom:8px;flex-wrap:wrap}
+.wysiwyg-bar button{min-width:34px;height:32px;border:1px solid var(--border);background:var(--surface);border-radius:5px;cursor:pointer;font-size:.82rem;color:var(--navy);padding:0 8px}
+.wysiwyg-bar button:hover{border-color:var(--accent);color:var(--accent-2)}
+.wysiwyg{border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;min-height:180px;max-height:340px;overflow:auto;background:var(--surface);font-size:.92rem}
+.wysiwyg:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.adm-2col{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
+.range-row{display:flex;align-items:center;gap:12px}
+.range-row input[type=range]{flex:1;accent-color:var(--accent)}
+.range-val{font-weight:700;color:var(--navy);min-width:52px;text-align:right}
+.danger-zone{border:1px solid #EFC7C0;background:var(--err-soft);border-radius:var(--radius);padding:18px;margin-top:22px}
+.danger-zone h4{color:var(--err);margin:0 0 6px;font-size:.95rem}
+.danger-zone p{font-size:.82rem;color:var(--muted);margin:0 0 12px}
+/* ================= ФУТЕР ================= */
+.site-footer{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#B9C8DB;padding:56px 0 0;scroll-margin-top:calc(var(--header-h) + 10px)}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr 1fr;gap:36px;padding-bottom:40px}
+.site-footer h4{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;margin:0 0 16px}
+.site-footer a{color:#B9C8DB}
+.site-footer a:hover{color:#fff}
+.footer-brand{display:flex;gap:12px;align-items:center;margin-bottom:14px;color:#fff}
+.footer-brand b{font-size:.95rem;display:block}
+.footer-brand span{font-size:.72rem;color:#8FA3BC;text-transform:uppercase;letter-spacing:.07em}
+.footer-about{font-size:.84rem;color:#8FA3BC}
+.f-nav{display:flex;flex-direction:column;gap:9px;font-size:.88rem}
+.f-contact{display:flex;gap:10px;font-size:.86rem;margin-bottom:12px;align-items:flex-start}
+.f-contact svg{flex:none;margin-top:3px;color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:18px 0;font-size:.78rem;color:#8FA3BC;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.footer-bottom a{color:#B9C8DB;text-decoration:underline}
+.footer-bottom .proto{margin-left:auto}
+.btn-max{background:var(--accent);color:#fff}
+.btn-max:hover{background:var(--accent-2);color:#fff}
+/* ================= МОДАЛКА / ТОСТЫ ================= */
+.modal-wrap{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-backdrop{position:absolute;inset:0;background:rgba(21,42,71,.55)}
+.modal{position:relative;background:var(--surface);border-radius:var(--radius);max-width:560px;width:100%;max-height:88vh;overflow:auto;box-shadow:var(--shadow-lg);animation:pop .18s ease}
+.modal.lg{max-width:720px}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--surface);z-index:2}
+.modal-head h3{margin:0;font-size:1.08rem}
+.modal-close{background:none;border:none;font-size:1.5rem;line-height:1;color:var(--muted);cursor:pointer;padding:2px 8px}
+.modal-close:hover{color:var(--err)}
+.modal-body{padding:22px}
+.modal-img{aspect-ratio:16/9;border-radius:var(--radius-sm);overflow:hidden;margin-bottom:16px;background:var(--navy)}
+.modal-img img{width:100%;height:100%;object-fit:cover}
+.meta-row{display:flex;gap:10px;align-items:center;font-size:.9rem;color:var(--text);margin-bottom:9px}
+.meta-row svg{color:var(--accent-2);flex:none}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;padding-top:16px;flex-wrap:wrap}
+.dl{display:grid;grid-template-columns:130px 1fr;gap:8px 14px;font-size:.88rem;margin:0}
+.dl dt{color:var(--muted)}
+.dl dd{margin:0;color:var(--text);word-break:break-word}
+#toast-root{position:fixed;right:18px;bottom:18px;z-index:200;display:flex;flex-direction:column;gap:10px}
+.toast{display:flex;align-items:center;background:var(--navy);color:#fff;font-size:.87rem;padding:13px 18px;border-radius:var(--radius-sm);border-left:4px solid var(--accent);box-shadow:var(--shadow-lg);opacity:0;transform:translateX(16px);transition:.28s;max-width:360px}
+.toast.show{opacity:1;transform:none}
+.toast.error{border-left-color:var(--err)}
+.toast.ok{border-left-color:var(--ok)}
+.toast-btn{background:none;border:none;color:#fff;text-decoration:underline;font-weight:700;cursor:pointer;margin-left:12px;font-size:.85rem;flex:none}
+.toast-btn:hover{color:var(--accent-soft)}
+/* ================= АНИМАЦИИ / АДАПТИВ ================= */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media (max-width:1024px){
+  .ev-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(3,1fr)}
+  .af-grid{grid-template-columns:minmax(0,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .adm-2col{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .site-nav{position:absolute;top:var(--header-h);left:0;right:0;background:var(--surface);border-bottom:1px solid var(--border);flex-direction:column;padding:10px 16px 16px;display:none;box-shadow:var(--shadow)}
+  .site-header.nav-open .site-nav{display:flex}
+  .burger{display:inline-flex}
+  .header-actions{margin-left:auto}
+  .hero-grid,.about-grid,.in-grid{grid-template-columns:1fr}
+  h1{font-size:2.1rem}
+}
+@media (max-width:640px){
+  .section{padding:52px 0}
+  .ev-grid,.tiles,.form-row{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .brand-txt span{display:none}
+  .btn-max .max-txt{display:none}
+  .ev-count{margin-left:0;width:100%}
+  .adm-count{margin-left:0;width:100%}
+  h1{font-size:1.8rem}h2{font-size:1.5rem}
+  .dl{grid-template-columns:1fr}
+  .dl dt{margin-top:6px}
+}
+@media (max-width:420px){.team-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<noscript><div style="padding:20px;text-align:center;background:#FBEAE7;color:#C0392B">Для работы сайта включите JavaScript.</div></noscript>
+<div id="fatal" hidden><span class="fatal-msg"></span><button type="button" onclick="return vskHardReset()">Сбросить данные и перезагрузить</button></div>
+
+<!-- ================= ШАПКА ================= -->
+<header class="site-header" id="site-header">
+  <div class="container header-in">
+    <a class="brand" href="#top" aria-label="На главную">
+      <img src="/frontend/assets/Эмблема_ГОР_ВСК_W2.png" height="42" style="display: block;">
+    </a>
+    <nav class="site-nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">О движении</a>
+      <a href="#afisha">Афиша</a>
+      <a href="#events">Мероприятия</a>
+      <a href="#team">Специалисты</a>
+      <a href="#internship">Стажировка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-max btn-sm max-link" href="#" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.8L3 20l1-4.9a8.3 8.3 0 0 1-1-4A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg>
+        <span class="max-txt">Канал в MAX</span>
+      </a>
+      <a class="btn btn-outline btn-icon" href="#admin" id="hdr-admin" title="Админ-панель" aria-label="Админ-панель">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5h.1a1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        <span class="admin-dot" aria-hidden="true"></span>
+      </a>
+      <button class="burger" data-action="nav-toggle" aria-label="Меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- ================= 1. ВИЗИТКА ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">ППК «Военно-строительная компания»</span>
+      <h1>Актив молодежи ППК «ВСК»</h1>
+      <p class="lead">Строим объекты страны — строим карьеру вместе. Стажировки, практика и наставничество для студентов и молодых специалистов 18–35 лет.</p>
+      <div class="hero-cta">
+        <a class="btn btn-accent" href="#internship">Оставить анкету на стажировку</a>
+        <a class="btn btn-outline max-link" href="#" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.8L3 20l1-4.9a8.3 8.3 0 0 1-1-4A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg>
+          Канал «Военстрой» в MAX
+        </a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">Стажировки и практика</span><span class="chip">Наставничество</span><span class="chip">Карьерный резерв</span><span class="chip">Спорт и волонтёрство</span>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Кратко о компании</h3>
+      <p>ППК «ВСК» — публично-правовая компания, которая ведёт строительство объектов в интересах Минобороны России: военные городки, жилые комплексы, школы и детские сады.</p>
+      <p>Актив молодежи объединяет сотрудников до 35 лет: помогает адаптироваться на производстве, расти профессионально и реализовывать собственные проекты.</p>
+      <div class="hero-stats">
+        <div class="stat"><b>120+</b><span>участников актива</span></div>
+        <div class="stat"><b>24</b><span>мероприятия в год</span></div>
+        <div class="stat"><b>6</b><span>направлений стажировок</span></div>
+        <div class="stat"><b>16</b><span>наставников</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= 2. О ДВИЖЕНИИ ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">01 · О движении</span>
+      <h2>Цели, задачи и история Актива</h2>
+      <p class="section-sub">Сообщество молодых инженеров, проектировщиков и строителей компании. Текст этого блока редактируется через админ-панель (WYSIWYG).</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-body card reveal" id="about-body"></div>
+      <div class="tiles reveal">
+        <div class="tile">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <h4>Наставничество</h4><p>За каждым молодым специалистом закрепляется опытный наставник на первый год работы.</p>
+        </div>
+        <div class="tile">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+          <h4>Профразвитие</h4><p>Лекции, хакатоны, школы наставников и экскурсии на действующие стройплощадки.</p>
+        </div>
+        <div class="tile">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 0 1 0 20M2 12h20"/></svg>
+          <h4>Спорт и здоровье</h4><p>Корпоративные турниры по волейболу, мини-футболу и лыжные старты.</p>
+        </div>
+        <div class="tile">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <h4>Волонтёрство</h4><p>Субботники у мемориалов, помощь ветеранам и социальные акции компании.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. АФИША ================= -->
+<section class="section alt" id="afisha">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">02 · Афиша мероприятий</span>
+      <h2>Календарь ближайших событий</h2>
+      <p class="section-sub">Выберите дату в календаре или посмотрите список ближайших мероприятий. Даты с точкой — дни, на которые запланированы события.</p>
+    </div>
+    <div class="af-grid reveal">
+      <div class="card">
+        <div class="cal-head">
+          <span class="cal-title" id="cal-title"></span>
+          <div class="cal-nav">
+            <button class="btn btn-outline btn-icon" data-action="cal-prev" aria-label="Предыдущий месяц"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button class="btn btn-outline btn-sm" data-action="cal-today">Сегодня</button>
+            <button class="btn btn-outline btn-icon" data-action="cal-next" aria-label="Следующий месяц"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-week"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+        <div class="cal-grid" id="cal-grid"></div>
+        <div class="cal-day-list" id="cal-day-list"></div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">Ближайшие мероприятия</h3>
+        <div class="af-list" id="af-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. НАШИ МЕРОПРИЯТИЯ ================= -->
+<section class="section" id="events">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">03 · Наши мероприятия</span>
+      <h2>Анонсы и архив</h2>
+      <p class="section-sub">Все события Актива молодежи: от хакатонов до спортивных турниров. Нажмите на карточку, чтобы открыть подробности.</p>
+    </div>
+    <div class="ev-toolbar reveal">
+      <div class="filters" role="group" aria-label="Фильтр мероприятий">
+        <button data-action="ev-filter" data-filter="all" class="active">Все</button>
+        <button data-action="ev-filter" data-filter="up">Анонсы</button>
+        <button data-action="ev-filter" data-filter="past">Архив</button>
+      </div>
+      <input class="ev-search" id="ev-search" type="search" placeholder="Поиск по названию…" aria-label="Поиск мероприятий" autocomplete="off">
+      <span class="ev-count" id="ev-count"></span>
+    </div>
+    <div class="ev-grid reveal" id="ev-grid"></div>
+  </div>
+</section>
+
+<!-- ================= 5. МОЛОДЫЕ СПЕЦИАЛИСТЫ ================= -->
+<section class="section alt" id="team">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">04 · Наши молодые специалисты</span>
+      <h2>Лица Актива молодежи</h2>
+      <p class="section-sub">Инженеры, проектировщики и строители, которые уже растут в профессии вместе с компанией.</p>
+    </div>
+    <div class="team-grid reveal" id="team-grid"></div>
+  </div>
+</section>
+
+<!-- ================= 6. АНКЕТА НА СТАЖИРОВКУ ================= -->
+<section class="section" id="internship">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">05 · Стажировка и практика</span>
+      <h2>Места на стажировку и практику</h2>
+      <p class="section-sub">Приём анкет на ближайший сезон практики. Заполните форму — заявка попадёт к руководителю молодежного движения.</p>
+    </div>
+    <div class="in-grid">
+      <div class="reveal">
+        <h3 style="margin-bottom:14px">Открытые направления</h3>
+        <div class="dir-list" id="dir-list"></div>
+        <h3 style="margin-bottom:14px">Как проходит отбор</h3>
+        <ol class="steps">
+          <li>Заполняете анкету на сайте — она сохраняется и передаётся руководителю Актива.</li>
+          <li>Собеседование с наставником направления (очно или по видеосвязи).</li>
+          <li>Приглашение на практику, закрепление наставника и индивидуальный план.</li>
+        </ol>
+      </div>
+      <div class="card reveal">
+        <form id="intern-form" novalidate>
+          <h3 style="margin-bottom:16px">Анкета кандидата</h3>
+          <div class="field"><label for="in-name">ФИО</label><input id="in-name" type="text" autocomplete="name" maxlength="90" placeholder="Иванов Иван Иванович"><small class="f-err"></small></div>
+          <div class="form-row">
+            <div class="field"><label for="in-phone">Телефон</label><input id="in-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="+7 900 000-00-00"><small class="f-err"></small></div>
+            <div class="field"><label for="in-email">Email</label><input id="in-email" type="email" autocomplete="email" maxlength="60" placeholder="student@mail.ru"><small class="f-err"></small></div>
+          </div>
+          <div class="field"><label for="in-edu">Вуз / колледж, курс</label><input id="in-edu" type="text" maxlength="90" placeholder="МГСУ, 3 курс, ПГС"><small class="f-err"></small></div>
+          <div class="form-row">
+            <div class="field"><label for="in-dir">Направление</label><select id="in-dir"></select><small class="f-err"></small></div>
+            <div class="field"><label for="in-period">Период практики</label><select id="in-period"><option>Ближайшие 4 недели</option><option>Через 1–3 месяца</option><option>Летняя практика</option><option>Гибкий график</option></select><small class="f-err"></small></div>
+          </div>
+          <div class="field"><label for="in-about">О себе (навыки, опыт, мотивация)</label><textarea id="in-about" maxlength="800" placeholder="Владею AutoCAD и Revit, участвовал в студенческом стройотряде…"></textarea><small class="f-err"></small></div>
+          <label class="consent"><input type="checkbox" id="in-consent"><span>Даю согласие на обработку персональных данных в целях рассмотрения заявки на стажировку.</span></label>
+          <small class="f-err" id="consent-err" style="margin:-8px 0 10px"></small>
+          <button class="btn btn-accent btn-block" type="submit">Отправить анкету</button>
+        </form>
+        <div id="intern-success" class="success-box" hidden>
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.7 2.7L16 9.5"/></svg>
+          <h3>Анкета принята</h3>
+          <p id="succ-text" style="color:var(--muted);font-size:.9rem"></p>
+          <a class="btn btn-primary" id="succ-mail" href="#">Отправить на email</a>
+          <a class="btn btn-max max-link" href="#" target="_blank" rel="noopener">Написать в MAX</a>
+          <div style="margin-top:10px"><button class="btn btn-ghost btn-sm" data-action="intern-again">Заполнить ещё одну анкету</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. АДМИН-ПАНЕЛЬ ================= -->
+<section class="section alt" id="admin">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">06 · Админ-панель</span>
+      <h2>Управление контентом</h2>
+      <p class="section-sub">Мероприятия, специалисты, заявки, тексты, SEO и настройки. Доступ только для администратора.</p>
+    </div>
+
+    <div class="adm-gate card reveal" id="admin-login">
+      <div class="login-lock">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h3 style="margin-bottom:14px;text-align:center">Вход для администратора</h3>
+      <form id="login-form" novalidate onsubmit="return vskLogin(event)">
+        <div class="field"><label for="l-login">Логин</label><input id="l-login" type="text" autocomplete="username" autocapitalize="off" spellcheck="false"><small class="f-err"></small></div>
+        <div class="field"><label for="l-pass">Пароль</label>
+          <span class="pass-wrap">
+            <input id="l-pass" type="password" autocomplete="current-password">
+            <button type="button" class="pass-toggle" onclick="return vskTogglePass(this)" aria-label="Показать пароль" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </span>
+          <small class="f-err"></small>
+        </div>
+        <small class="f-err" id="login-err" style="margin-bottom:10px"></small>
+        <button class="btn btn-primary btn-block" type="submit" id="login-btn" onclick="return vskLogin(event)">Войти в панель</button>
+        <button class="btn btn-outline btn-block btn-sm" type="button" onclick="return vskDemoFill()" style="margin-top:8px">Заполнить демо-доступ</button>
+        <small id="login-status" class="login-status" aria-live="polite"></small>
+      </form>
+      <p class="adm-hint">Демо-доступ для жюри: логин <code>admin</code>, пароль <code>vsk2026</code>. Клиентская проверка не является защитой — в продакшене требуется серверная авторизация.</p>
+    </div>
+
+    <div id="admin-panel" hidden>
+      <div class="adm-top">
+        <span class="adm-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 13 4 4L19 7"/></svg>Администратор</span>
+        <span class="adm-stat">Анонсов: <b id="st-ev">0</b></span>
+        <span class="adm-stat">Специалистов: <b id="st-tm">0</b></span>
+        <span class="adm-stat">Новых заявок: <b id="st-app">0</b></span>
+        <button class="btn btn-outline btn-sm" type="button" onclick="return vskLogout()" style="margin-left:auto">Выйти</button>
+      </div>
+      <div class="adm-tabs" id="adm-tabs" role="tablist">
+        <button class="adm-tab active" data-action="admin-tab" data-tab="events">Мероприятия</button>
+        <button class="adm-tab" data-action="admin-tab" data-tab="team">Специалисты</button>
+        <button class="adm-tab" data-action="admin-tab" data-tab="apps">Заявки <span class="count-badge" id="apps-badge" hidden>0</span></button>
+        <button class="adm-tab" data-action="admin-tab" data-tab="content">Контент и SEO</button>
+        <button class="adm-tab" data-action="admin-tab" data-tab="settings">Настройки</button>
+      </div>
+
+      <div id="adm-events">
+        <div class="adm-toolbar">
+          <button class="btn btn-accent btn-sm" data-action="add-event">+ Добавить мероприятие</button>
+          <input class="adm-input" id="adm-ev-search" type="search" placeholder="Поиск по названию…" autocomplete="off" aria-label="Поиск мероприятий в таблице">
+          <select class="adm-input" id="adm-ev-sort" aria-label="Сортировка мероприятий">
+            <option value="date-desc">Сначала новые</option>
+            <option value="date-asc">Сначала старые</option>
+            <option value="title-asc">По названию А–Я</option>
+          </select>
+          <span class="adm-count" id="adm-ev-count"></span>
+        </div>
+        <div class="table-scroll"><table>
+          <thead><tr><th></th><th>Название</th><th>Дата</th><th>Статус</th><th style="text-align:right">Действия</th></tr></thead>
+          <tbody id="adm-ev-body"></tbody>
+        </table></div>
+      </div>
+
+      <div id="adm-team" hidden>
+        <div class="adm-toolbar">
+          <button class="btn btn-accent btn-sm" data-action="add-team">+ Добавить специалиста</button>
+          <input class="adm-input" id="adm-tm-search" type="search" placeholder="Поиск по ФИО или должности…" autocomplete="off" aria-label="Поиск специалистов">
+          <span class="adm-count" id="adm-tm-count"></span>
+        </div>
+        <div class="table-scroll"><table>
+          <thead><tr><th></th><th>ФИО</th><th>Возраст</th><th>Должность</th><th style="text-align:right">Действия</th></tr></thead>
+          <tbody id="adm-team-body"></tbody>
+        </table></div>
+      </div>
+
+      <div id="adm-apps" hidden>
+        <div class="adm-toolbar">
+          <button class="btn btn-outline btn-sm" data-action="export-csv">Экспорт всех заявок (CSV)</button>
+          <select class="adm-input" id="adm-apps-filter" aria-label="Фильтр заявок по статусу">
+            <option value="all">Все статусы</option>
+            <option value="Новая">Новые</option>
+            <option value="В работе">В работе</option>
+            <option value="Закрыта">Закрытые</option>
+          </select>
+          <span class="adm-count" id="adm-apps-count"></span>
+        </div>
+        <div class="table-scroll"><table>
+          <thead><tr><th>Дата</th><th>Кандидат</th><th>Направление</th><th>Статус</th><th style="text-align:right">Действия</th></tr></thead>
+          <tbody id="adm-apps-body"></tbody>
+        </table></div>
+        <div class="empty" id="apps-empty" hidden>Заявок пока нет. Отправьте тестовую анкету из блока «Стажировка».</div>
+      </div>
+
+      <div id="adm-content" hidden>
+        <div class="adm-2col">
+          <div class="card">
+            <h3 style="margin-bottom:12px">Текст блока «О движении» (WYSIWYG)</h3>
+            <div class="wysiwyg-bar" id="wysiwyg-bar">
+              <button type="button" data-action="wcmd" data-cmd="bold" title="Полужирный">Ж</button>
+              <button type="button" data-action="wcmd" data-cmd="italic" title="Курсив">К</button>
+              <button type="button" data-action="wcmd" data-cmd="block:h3" title="Заголовок">Заг</button>
+              <button type="button" data-action="wcmd" data-cmd="block:p" title="Абзац">Абз</button>
+              <button type="button" data-action="wcmd" data-cmd="insertUnorderedList" title="Маркированный список">Сп</button>
+              <button type="button" data-action="wcmd" data-cmd="insertOrderedList" title="Нумерованный список">Нум</button>
+              <button type="button" data-action="wcmd" data-cmd="removeFormat" title="Сбросить формат">Tx</button>
+            </div>
+            <div class="wysiwyg" id="wysiwyg" contenteditable="true" aria-label="Редактор текста о движении"></div>
+            <div class="modal-foot"><a class="btn btn-ghost btn-sm" href="#about">Посмотреть на сайте</a><button class="btn btn-primary btn-sm" data-action="save-about">Сохранить текст</button></div>
+          </div>
+          <div class="card">
+            <h3 style="margin-bottom:12px">SEO-теги страницы</h3>
+            <div class="field"><label for="seo-title">Title</label><input id="seo-title" type="text" maxlength="70"><small class="f-err"></small></div>
+            <div class="field"><label for="seo-desc">Description</label><textarea id="seo-desc" maxlength="200"></textarea><small class="f-err"></small></div>
+            <button class="btn btn-primary btn-sm" data-action="apply-seo">Применить</button>
+            <p class="form-note">Прототип обновляет title и meta description в текущей вкладке. Для индексации поисковиками нужен prerender/SSR.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="adm-settings" hidden>
+        <div class="adm-2col">
+          <div class="card">
+            <h3 style="margin-bottom:12px">Размер шрифта сайта</h3>
+            <div class="range-row">
+              <button class="btn btn-outline btn-icon" data-action="font-step" data-d="-1" aria-label="Уменьшить шрифт">A−</button>
+              <input type="range" id="font-range" min="14" max="20" step="1" aria-label="Базовый размер шрифта">
+              <button class="btn btn-outline btn-icon" data-action="font-step" data-d="1" aria-label="Увеличить шрифт">A+</button>
+              <span class="range-val" id="font-val">16 px</span>
+            </div>
+            <p class="form-note">Меняется базовый размер (rem), весь сайт масштабируется пропорционально. Настройка сохраняется.</p>
+            <div class="modal-foot" style="justify-content:flex-start">
+              <button class="btn btn-outline btn-sm" data-action="export-json">Экспорт всех данных (JSON)</button>
+              <button class="btn btn-outline btn-sm" data-action="import-json">Импорт JSON</button>
+              <input type="file" id="import-file" accept="application/json" hidden>
+            </div>
+          </div>
+          <div class="danger-zone">
+            <h4>Сброс данных</h4>
+            <p>Удалит все изменения и заявки, вернёт демонстрационный контент.</p>
+            <button class="btn btn-danger btn-sm" data-action="reset-demo">Сбросить к демо-данным</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 8. ФУТЕР / КОНТАКТЫ ================= -->
+<footer class="site-footer" id="contacts">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="/frontend/assets/Эмблема_ГОР_ВСК_W2.png" height="40" style="display: block;">
+        </div>
+        <p class="footer-about">Молодежное движение Публично-правовой компании «Военно-строительная компания». Стажировки, практика, наставничество и карьера для молодых специалистов.</p>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <nav class="f-nav" aria-label="Навигация в футере">
+          <a href="#about">О движении</a><a href="#afisha">Афиша мероприятий</a><a href="#events">Наши мероприятия</a><a href="#team">Молодые специалисты</a><a href="#internship">Анкета на стажировку</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <div class="f-contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="ct-addr"></span></div>
+        <div class="f-contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a id="ct-phone" href="#"></a></div>
+        <div class="f-contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a id="ct-mail" href="#"></a></div>
+        <div class="f-contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Пн–Пт, 9:00–18:00 (МСК)</span></div>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <p style="font-size:.84rem;color:#8FA3BC">Канал «Военстрой» и личное сообщение руководителю молодежного движения — в MAX.</p>
+        <a class="btn btn-max btn-sm max-link" href="#" target="_blank" rel="noopener" style="margin-bottom:10px">Открыть канал в MAX</a><br>
+        <a class="btn btn-outline btn-sm max-link" href="#" target="_blank" rel="noopener" style="border-color:rgba(255,255,255,.3);color:#fff">Написать руководителю</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Актив молодежи ППК «ВСК»</span>
+      <a href="https://vskmo.ru/" target="_blank" rel="noopener">Официальный сайт компании — vskmo.ru</a>
+    </div>
+  </div>
+</footer>
+
+<div id="modal-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+
+<script>
+'use strict';
+/* ================= КОНФИГУРАЦИЯ ================= */
+const CONFIG = {
+  maxChannelUrl: 'https://max.ru/vskmo',
+  email: 'delo@mo-vsk.ru',                     
+  phone: '+7 (499) 390-34-34',                
+  phoneHref: '+74993903434',                   
+  address: 'г. Москва, ул. Строителей, д. 1',
+  adminLogin: 'admin',
+  adminPass: 'vsk2026'
+};
+const TAGS = ['Карьера','Образование','Наука и технологии','Спорт','Волонтёрство','Наставничество','Практика'];
+const DIRS = [
+  {name:'ПТО — производственно-технический отдел', slots:4},
+  {name:'BIM-проектирование', slots:3},
+  {name:'Сметное дело и ценообразование', slots:2},
+  {name:'Геодезическое сопровождение', slots:2},
+  {name:'Управление строительными проектами', slots:3},
+  {name:'Охрана труда и промбезопасность', slots:2}
+];
+
+/* ================= УТИЛИТЫ ================= */
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const pad = n => String(n).padStart(2,'0');
+const isoOf = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const todayISO = () => isoOf(new Date());
+const dOff = n => { const d = new Date(); d.setDate(d.getDate()+n); return isoOf(d); };
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+const parseD = iso => new Date(iso + 'T00:00:00');
+const fmtDate = iso => { const d = parseD(iso); return isNaN(d) ? String(iso) : d.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'}); };
+const ageWord = n => { const a=n%10,b=n%100; if(a===1&&b!==11)return'год'; if(a>=2&&a<=4&&(b<12||b>14))return'года'; return'лет'; };
+const plural = (n,f) => { const a=n%10,b=n%100; if(a===1&&b!==11)return f[0]; if(a>=2&&a<=4&&(b<12||b>14))return f[1]; return f[2]; };
+const clamp = (v,a,b) => Math.min(b, Math.max(a, v));
+
+/* ================= ХРАНИЛИЩЕ (безопасное) ================= */
+const mem = Object.create(null);
+function sGet(k){ try{ const v = localStorage.getItem(k); if(v !== null) return v; }catch{} return (k in mem) ? mem[k] : null; }
+function sSet(k,v){ mem[k]=v; try{ localStorage.setItem(k,v); return true; }catch{ return false; } }
+function sDel(k){ delete mem[k]; try{ localStorage.removeItem(k); }catch{} }
+function ssGet(k){ try{ const v = sessionStorage.getItem(k); if(v !== null) return v; }catch{} return ('ss:'+k in mem) ? mem['ss:'+k] : null; }
+function ssSet(k,v){ mem['ss:'+k]=v; try{ sessionStorage.setItem(k,v); }catch{} }
+function ssDel(k){ delete mem['ss:'+k]; try{ sessionStorage.removeItem(k); }catch{} }
+const isAdmin = () => ssGet('admin') === '1';
+
+/* ================= ВХОД: hoisted-функции + inline-обработчики ================= */
+function vskShake(){
+  const c = document.getElementById('admin-login');
+  if(!c) return;
+  c.classList.remove('shake'); void c.offsetWidth; c.classList.add('shake');
+}
+function refreshAdminUI(){
+  const ok = isAdmin();
+  document.body.classList.toggle('admin-mode', ok);
+  const g = document.getElementById('admin-login');
+  const p = document.getElementById('admin-panel');
+  if(g) g.hidden = ok;
+  if(p) p.hidden = !ok;
+  const h = document.getElementById('hdr-admin');
+  if(h) h.title = ok ? 'Админ-панель (вы вошли)' : 'Админ-панель';
+}
+function vskLogin(ev){
+  if(ev && ev.preventDefault) ev.preventDefault();
+  const err = document.getElementById('login-err');
+  const st = document.getElementById('login-status');
+  try{
+    const l = (document.getElementById('l-login').value || '').trim().toLowerCase();
+    const p = (document.getElementById('l-pass').value || '').trim();
+    if(!l || !p){
+      if(err) err.textContent = !l ? 'Введите логин' : 'Введите пароль';
+      if(st){ st.textContent = 'Заполните оба поля'; st.className = 'login-status warn'; }
+      vskShake(); return false;
+    }
+    if(l === CONFIG.adminLogin.toLowerCase() && p === CONFIG.adminPass){
+      ssSet('admin','1');
+      if(err) err.textContent = '';
+      document.getElementById('login-form').reset();
+      document.getElementById('l-pass').type = 'password';
+      refreshAdminUI();
+      if(st){ st.textContent = 'Вход выполнен. Панель управления открыта.'; st.className = 'login-status ok'; }
+      try{ if(window.__vskReady) renderAdminTables(); }catch{}
+      try{ toast('Вы вошли как администратор'); }catch{}
+      document.getElementById('admin').scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      if(err) err.textContent = 'Неверный логин или пароль. Демо-доступ: admin / vsk2026.';
+      if(st){ st.textContent = 'Отказано в доступе'; st.className = 'login-status warn'; }
+      vskShake();
+      document.getElementById('l-pass').select();
+    }
+  }catch(ex){
+    if(err) err.textContent = 'Ошибка входа: ' + ex.message;
+  }
+  return false;
+}
+function vskLogout(){
+  ssDel('admin');
+  try{ closeModal(); }catch{}
+  refreshAdminUI();
+  try{ toast('Вы вышли из панели администратора'); }catch{}
+  document.getElementById('admin').scrollIntoView({behavior:'smooth', block:'start'});
+  return false;
+}
+function vskDemoFill(){
+  document.getElementById('l-login').value = CONFIG.adminLogin;
+  document.getElementById('l-pass').value = CONFIG.adminPass;
+  const err = document.getElementById('login-err'); if(err) err.textContent = '';
+  const st = document.getElementById('login-status');
+  if(st){ st.textContent = 'Демо-доступ заполнен — нажмите «Войти в панель»'; st.className = 'login-status'; }
+  document.getElementById('login-btn').focus();
+  return false;
+}
+function vskTogglePass(btn){
+  const inp = document.getElementById('l-pass');
+  const show = inp.type === 'password';
+  inp.type = show ? 'text' : 'password';
+  btn.setAttribute('aria-pressed', String(show));
+  btn.setAttribute('aria-label', show ? 'Скрыть пароль' : 'Показать пароль');
+  btn.innerHTML = show
+    ? '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24M1 1l22 22"/></svg>'
+    : '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>';
+  inp.focus();
+  return false;
+}
+function vskFatal(ex){
+  const b = document.getElementById('fatal');
+  if(b){
+    b.hidden = false;
+    const m = b.querySelector('.fatal-msg');
+    if(m) m.textContent = 'Ошибка инициализации: ' + (ex && ex.message ? ex.message : ex) + '. Вход работает в аварийном режиме; попробуйте сбросить данные.';
+  }
+  if(window.console) console.error(ex);
+}
+function vskHardReset(){
+  try{ Object.keys(localStorage).filter(k => k.indexOf('vskAktiv') === 0).forEach(k => localStorage.removeItem(k)); }catch{}
+  location.reload();
+  return false;
+}
+
+/* ================= ТОСТЫ / ЗАГРУЗКИ / САНИТАЙЗ ================= */
+function toast(msg, type='ok', action=null){
+  const t = document.createElement('div');
+  t.className = 'toast ' + type;
+  const span = document.createElement('span'); span.textContent = msg; t.append(span);
+  if(action){
+    const b = document.createElement('button');
+    b.className = 'toast-btn'; b.textContent = action.label; b.dataset.action = action.action;
+    t.append(b);
+  }
+  $('#toast-root').append(t);
+  requestAnimationFrame(()=>t.classList.add('show'));
+  setTimeout(()=>{ t.classList.remove('show'); setTimeout(()=>t.remove(),300); }, action ? 6500 : 3400);
+  return t;
+}
+function download(name, content, mime){
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([content],{type:mime}));
+  a.download = name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 800);
+}
+function sanitize(html){
+  const t = document.createElement('template'); t.innerHTML = String(html ?? '');
+  t.content.querySelectorAll('script,style,iframe,object,embed,form,input,link,meta').forEach(n=>n.remove());
+  t.content.querySelectorAll('*').forEach(el=>{
+    [...el.attributes].forEach(at=>{
+      if(/^on/i.test(at.name) || (/^(href|src)$/i.test(at.name) && /^\s*javascript:/i.test(at.value))) el.removeAttribute(at.name);
+    });
+  });
+  return t.innerHTML;
+}
+
+/* ================= ИЗОБРАЖЕНИЯ-ЗАГЛУШКИ ================= */
+const svgURI = s => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
+function phEvent(label, i=0){
+  const shades = [['#152A47','#27496D'],['#1E3A5F','#2E5077'],['#12233B','#1F3A5F'],['#20304A','#33587F']];
+  const [c1,c2] = shades[i % shades.length];
+  const txt = esc(String(label).toUpperCase());
+  return svgURI(`<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><g stroke="#ffffff" stroke-opacity=".07"><path d="M0 90h800M0 180h800M0 270h800M0 360h800M100 0v450M250 0v450M400 0v450M550 0v450M700 0v450"/></g><g fill="#ffffff" fill-opacity=".14"><rect x="90" y="240" width="90" height="150"/><rect x="200" y="190" width="110" height="200"/><rect x="330" y="260" width="80" height="130"/><rect x="430" y="150" width="120" height="240"/><rect x="570" y="220" width="100" height="170"/></g><g stroke="#2E8FC7" stroke-width="6" fill="none"><path d="M640 390V110h-260M640 110l70 40M380 110v46"/><rect x="368" y="156" width="24" height="20" fill="#2E8FC7" stroke="none"/></g><path d="m120 70 5 11 12 1.5-9 8.5 2.5 12-10.5-6-10.5 6 2.5-12-9-8.5 12-1.5z" fill="#2E8FC7"/><text x="40" y="420" font-family="Arial" font-size="26" font-weight="bold" fill="#ffffff" fill-opacity=".85" letter-spacing="3">${txt}</text></svg>`);
+}
+function phAvatar(name){
+  const parts = String(name).trim().split(/\s+/);
+  const ini = esc(((parts[0]?.[0]||'') + (parts[1]?.[0]||'')).toUpperCase() || 'ВСК');
+  return svgURI(`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EDF2F8"/><stop offset="1" stop-color="#DCE5EF"/></linearGradient></defs><rect width="400" height="400" fill="url(#b)"/><circle cx="200" cy="200" r="152" fill="#152A47"/><circle cx="200" cy="200" r="152" fill="none" stroke="#2E8FC7" stroke-width="7"/><circle cx="200" cy="200" r="136" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/><text x="200" y="238" font-family="Arial" font-size="112" font-weight="bold" fill="#ffffff" text-anchor="middle">${ini}</text></svg>`);
+}
+
+const K = {init:'vskAktiv.init', events:'vskAktiv.events', team:'vskAktiv.team', apps:'vskAktiv.apps', about:'vskAktiv.about', seo:'vskAktiv.seo', settings:'vskAktiv.settings'};
+const store = {
+  get(k,f){ const v = sGet(k); if(v === null) return f; try{ return JSON.parse(v); }catch{ return f; } },
+  set(k,v){ const ok = sSet(k, JSON.stringify(v)); if(!ok) toast('Хранилище браузера недоступно или переполнено: данные живут только до перезагрузки.','error'); return ok; }
+};
+
+/* ================= ДЕМО-ДАННЫЕ ================= */
+function seedEvents(){
+  const raw = [
+    ['День открытых дверей Актива молодежи', 8, '12:00','Главный офис, Москва','Карьера','Знакомство с направлениями работы компании, встречи с наставниками и презентация программы стажировок.'],
+    ['Хакатон «Цифровая стройка»', 15, '10:00','Технопарк ВСК','Наука и технологии','48 часов командной работы над задачами BIM-моделирования и автоматизации смет. Призовой фонд и менторы из проектных институтов.'],
+    ['Турнир по мини-футболу на кубок Актива', 22, '18:00','СК «Строитель»','Спорт','Традиционный турнир сборных подразделений. Восемь команд, кубок Актива и звание лучшего игрока сезона.'],
+    ['Лекция «BIM в военном строительстве»', 42, '15:00','Конференц-зал, Москва','Образование','Главный BIM-координатор компании — о цифровых двойниках объектов, требованиях к моделям и типичных ошибках проектировщиков.'],
+    ['Школа наставника', 50, '10:00','Учебный центр ВСК','Наставничество','Двухдневный интенсив для молодых специалистов, которые готовят заявки в программу наставничества и кадровый резерв.'],
+    ['Экскурсия на строительную площадку', 63, '11:00','ЖК «Северный», МО','Практика','Выезд на действующий объект: монолитные работы, организация стройгенплана и работа службы строительного контроля.'],
+    ['Круглый стол с выпускниками МГСУ', -7, '16:00','Главный офис, Москва','Образование','Выпускники строительных вузов, пришедшие в компанию за последние три года, — о старте карьеры и первых проектах.'],
+    ['Кубок ВСК по волейболу', -20, '17:00','СК «Строитель»','Спорт','Финал корпоративной лиги: сборная проектного блока против команды строителей. Победитель — сборная строителей, 3:1.'],
+    ['Форум молодых инженеров', -41, '10:00','Технопарк ВСК','Наука и технологии','Питч-сессия рационализаторских предложений: 14 проектов, 5 приняты к внедрению на объектах компании.'],
+    ['Субботник у мемориала воинам-строителям', -69, '09:00','Мемориальный комплекс','Волонтёрство','Волонтёрская акция Актива: благоустройство территории мемориала и шефская помощь ветеранам компании.'],
+    ['Стартовая школа Актива', -83, '10:00','Учебный центр ВСК','Карьера','Двухдневный адаптационный интенсив для новых сотрудников до 35 лет: знакомство, командные задачи, встреча с руководством.']
+  ];
+  return raw.map((r,i)=>({id:'e'+(i+1), title:r[0], date:dOff(r[1]), time:r[2], place:r[3], tag:r[4], desc:r[5], img:phEvent(r[4],i)}));
+}
+function seedTeam(){
+  return [
+    {id:'t1', name:'Соколов Андрей Дмитриевич', age:27, role:'Председатель Актива, инженер ПТО', dept:'Производственно-технический отдел', leader:true},
+    {id:'t2', name:'Ефимова Дарья Сергеевна', age:24, role:'Инженер-проектировщик, BIM-координатор', dept:'Проектный блок'},
+    {id:'t3', name:'Ковалёв Никита Игоревич', age:29, role:'Производитель работ', dept:'Строительное управление №2'},
+    {id:'t4', name:'Ахметова Алина Ринатовна', age:23, role:'Инженер-сметчик', dept:'Сметно-договорной отдел'},
+    {id:'t5', name:'Гусев Павел Андреевич', age:31, role:'Руководитель направления геодезии', dept:'Геодезическая служба'},
+    {id:'t6', name:'Литвинова Мария Олеговна', age:22, role:'Стажёр отдела капитального строительства', dept:'ОКС'},
+    {id:'t7', name:'Орлов Степан Викторович', age:26, role:'Инженер по охране труда', dept:'Служба ОТ и ПБ'},
+    {id:'t8', name:'Царёва Ольга Павловна', age:25, role:'Специалист по кадровому резерву', dept:'Департамент персонала'}
+  ].map(t=>({...t, img:phAvatar(t.name)}));
+}
+const SEED_ABOUT = '<h3>Цели</h3><p>Объединение молодых сотрудников ППК «ВСК», их профессиональная адаптация и развитие. Актив помогает студентам и выпускникам войти в профессию через стажировки, практику и наставничество, а компании — растить кадровый резерв.</p><h3>Задачи</h3><ol><li>Адаптация новых сотрудников до 35 лет и закрепление наставников.</li><li>Организация стажировок и производственной практики для студентов строительных вузов.</li><li>Профессиональные конкурсы, хакатоны и рационализаторская работа.</li><li>Спорт, волонтёрство и корпоративная культура.</li></ol><h3>История</h3><p>Актив молодежи создан в 2021 году по инициативе молодых инженеров компании. За пять лет движение выросло до 120+ участников: проведены десятки мероприятий, более сорока студентов прошли практику и остались работать в компании.</p>';
+
+function seed(){
+  if(sGet(K.init) === '4') return;
+  const evs = store.get(K.events, null);
+  if(!Array.isArray(evs) || !evs.length) store.set(K.events, seedEvents());
+  const tms = store.get(K.team, null);
+  if(!Array.isArray(tms) || !tms.length) store.set(K.team, seedTeam());
+  if(sGet(K.apps) === null) store.set(K.apps, []);
+  if(sGet(K.about) === null) store.set(K.about, SEED_ABOUT);
+  if(sGet(K.seo) === null) store.set(K.seo, {title:document.title, desc:$('meta[name="description"]').content});
+  if(sGet(K.settings) === null) store.set(K.settings, {fontSize:16});
+  sSet(K.init,'4');
+}
+function normEvent(e,i){
+  e = (e && typeof e==='object') ? e : {};
+  const tag = TAGS.includes(e.tag) ? e.tag : TAGS[0];
+  return {
+    id: typeof e.id==='string' && e.id ? e.id : uid(),
+    title: String(e.title||'Без названия'),
+    date: /^\d{4}-\d{2}-\d{2}$/.test(e.date) ? e.date : todayISO(),
+    time: typeof e.time==='string' ? e.time : '',
+    place: String(e.place||'Уточняется'),
+    tag, desc: String(e.desc||''),
+    img: typeof e.img==='string' && e.img ? e.img : phEvent(tag,i)
+  };
+}
+function normPerson(p){
+  p = (p && typeof p==='object') ? p : {};
+  const name = String(p.name||'Новый специалист');
+  const age = clamp(parseInt(p.age,10)||25, 16, 60);
+  return {
+    id: typeof p.id==='string' && p.id ? p.id : uid(),
+    name, age,
+    role: String(p.role||'Специалист'),
+    dept: String(p.dept||''),
+    leader: !!p.leader,
+    img: typeof p.img==='string' && p.img ? p.img : phAvatar(name)
+  };
+}
+function normApp(a){
+  a = (a && typeof a==='object') ? a : {};
+  return {
+    id: typeof a.id==='string' && a.id ? a.id : uid(),
+    createdAt: a.createdAt || new Date().toISOString(),
+    name: String(a.name||'—'), phone: String(a.phone||'—'), email: String(a.email||'—'),
+    edu: String(a.edu||'—'), dir: String(a.dir||'—'), period: String(a.period||'—'),
+    about: String(a.about||''), status: ['Новая','В работе','Закрыта'].includes(a.status)?a.status:'Новая'
+  };
+}
+
+/* ================= СОСТОЯНИЕ (с защитой от сбоя) ================= */
+let state;
+try{
+  seed();
+  state = {
+    events: (store.get(K.events,[])||[]).map(normEvent),
+    team: (store.get(K.team,[])||[]).map(normPerson),
+    apps: (store.get(K.apps,[])||[]).map(normApp),
+    about: sanitize(store.get(K.about, SEED_ABOUT)),
+    seo: store.get(K.seo, {title:document.title, desc:''}),
+    settings: store.get(K.settings, {fontSize:16}),
+    ui: {
+      filter:'all', search:'',
+      cal:{y:new Date().getFullYear(), m:new Date().getMonth(), sel:null},
+      adm:{evQ:'', evSort:'date-desc', tmQ:'', appFilter:'all'}
+    }
+  };
+}catch(ex){
+  state = {events:[],team:[],apps:[],about:SEED_ABOUT,seo:{title:document.title,desc:''},settings:{fontSize:16},
+    ui:{filter:'all',search:'',cal:{y:new Date().getFullYear(),m:new Date().getMonth(),sel:null},adm:{evQ:'',evSort:'date-desc',tmQ:'',appFilter:'all'}}};
+  vskFatal(ex);
+}
+const saveEvents = () => store.set(K.events, state.events);
+const saveTeam = () => store.set(K.team, state.team);
+const saveApps = () => store.set(K.apps, state.apps);
+
+/* ================= МОДАЛЬНЫЕ ОКНА ================= */
+let modalImg = '';
+function openModal(title, body, lg=false){
+  $('#modal-root').innerHTML =
+    `<div class="modal-wrap"><div class="modal-backdrop" data-action="close-modal"></div>
+      <div class="modal ${lg?'lg':''}" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+        <div class="modal-head"><h3>${esc(title)}</h3><button class="modal-close" data-action="close-modal" aria-label="Закрыть">×</button></div>
+        <div class="modal-body">${body}</div>
+      </div></div>`;
+  document.body.style.overflow = 'hidden';
+  const f = $('#modal-root').querySelector('input,select,textarea,button.btn');
+  if(f) f.focus();
+}
+function closeModal(){ $('#modal-root').innerHTML=''; document.body.style.overflow=''; modalImg=''; }
+
+/* ================= ОБРАБОТКА ИЗОБРАЖЕНИЙ ================= */
+function fileToDataURL(file){ return new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(r.result); r.onerror=()=>rej(new Error('read')); r.readAsDataURL(file); }); }
+async function processImage(file){
+  if(!file) return null;
+  if(!/^image\/(png|jpeg|webp)/.test(file.type)){ toast('Поддерживаются PNG, JPEG, WebP','error'); return null; }
+  if(file.size > 8*1024*1024){ toast('Файл больше 8 МБ','error'); return null; }
+  try{
+    const url = await fileToDataURL(file);
+    return await new Promise(res=>{
+      const img = new Image();
+      img.onload = ()=>{
+        try{
+          const max = 900, k = Math.min(1, max/Math.max(img.width,img.height));
+          const w = Math.max(1,Math.round(img.width*k)), h = Math.max(1,Math.round(img.height*k));
+          const c = document.createElement('canvas'); c.width=w; c.height=h;
+          const x = c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,w,h); x.drawImage(img,0,0,w,h);
+          res(c.toDataURL('image/jpeg', .8));
+        }catch{ res(url); }
+      };
+      img.onerror = ()=>res(url);
+      img.src = url;
+    });
+  }catch{ toast('Не удалось прочитать файл','error'); return null; }
+}
+
+/* ================= ВАЛИДАЦИЯ ================= */
+function mark(input, msg){
+  input.classList.toggle('invalid', !!msg);
+  const s = input.closest('.field')?.querySelector('.f-err');
+  if(s) s.textContent = msg || '';
+  return !msg;
+}
+
+/* ================= UNDO ================= */
+let lastDeleted = null, undoToast = null;
+function stashDelete(kind, item, index){
+  lastDeleted = {kind, item, index};
+  if(undoToast){ undoToast.remove(); undoToast = null; }
+}
+function restoreDeleted(){
+  if(!lastDeleted) return;
+  const {kind,item,index} = lastDeleted;
+  const arr = kind==='event' ? state.events : kind==='team' ? state.team : state.apps;
+  arr.splice(clamp(index,0,arr.length), 0, item);
+  if(kind==='event'){ saveEvents(); renderAfisha(); renderEvents(); }
+  if(kind==='team'){ saveTeam(); renderTeam(); }
+  if(kind==='app'){ saveApps(); }
+  renderAdminTables();
+  lastDeleted = null;
+  toast('Восстановлено');
+}
+
+/* ================= РЕНДЕР: ТЕКСТ / SEO / ШРИФТ ================= */
+function applyAbout(){ $('#about-body').innerHTML = sanitize(state.about); }
+function applySeo(){
+  document.title = state.seo.title || document.title;
+  $('meta[name="description"]').setAttribute('content', state.seo.desc || '');
+  $('#seo-title').value = state.seo.title || '';
+  $('#seo-desc').value = state.seo.desc || '';
+}
+function applyFont(){
+  const px = clamp(+state.settings.fontSize || 16, 14, 20);
+  state.settings.fontSize = px;
+  document.documentElement.style.setProperty('--fs-base', px + 'px');
+  $('#font-range').value = px;
+  $('#font-val').textContent = px + ' px';
+}
+
+/* ================= РЕНДЕР: АФИША ================= */
+function renderAfisha(){
+  const {y,m,sel} = state.ui.cal;
+  const label = new Date(y,m,1).toLocaleDateString('ru-RU',{month:'long',year:'numeric'}).replace(' г.','');
+  $('#cal-title').textContent = label.charAt(0).toUpperCase()+label.slice(1);
+  const map = {};
+  state.events.forEach(e=>{ map[e.date]=(map[e.date]||0)+1; });
+  const first = new Date(y,m,1), startIdx=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate();
+  const tISO = todayISO();
+  let html='';
+  for(let i=0;i<startIdx;i++) html+='<span class="cal-d empty"></span>';
+  for(let d=1;d<=days;d++){
+    const iso=`${y}-${pad(m+1)}-${pad(d)}`, n=map[iso]||0;
+    html+=`<button class="cal-d${iso===tISO?' today':''}${iso===sel?' sel':''}" data-action="cal-day" data-date="${iso}" aria-label="${fmtDate(iso)}${n?', мероприятий: '+n:''}">${d}${n?'<span class="cal-dot"></span>':''}</button>`;
+  }
+  $('#cal-grid').innerHTML = html;
+  const dl = $('#cal-day-list');
+  if(sel){
+    const list = state.events.filter(e=>e.date===sel).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+    dl.innerHTML = `<h4>${fmtDate(sel)} · <a href="#" data-action="cal-clear" style="font-size:.78rem">сбросить выбор</a></h4>` +
+      (list.length
+        ? `<div class="cal-mini">${list.map(e=>`<button data-action="open-event" data-id="${e.id}"><time>${esc(e.time||'—')}</time><span>${esc(e.title)}</span></button>`).join('')}</div>`
+        : '<p class="t-sub" style="margin:0">На эту дату мероприятий нет.</p>');
+  } else {
+    dl.innerHTML = '<p class="t-sub" style="margin:0">Выберите дату с точкой, чтобы увидеть мероприятия этого дня.</p>';
+  }
+  const up = state.events.filter(e=>e.date>=tISO).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,6);
+  $('#af-list').innerHTML = up.length ? up.map(e=>{
+    const d = parseD(e.date);
+    return `<button class="af-item" data-action="open-event" data-id="${e.id}">
+      <span class="af-date"><b>${d.getDate()}</b><span>${d.toLocaleDateString('ru-RU',{month:'short'}).replace('.','')}</span></span>
+      <span class="af-info"><b>${esc(e.title)}</b><span class="af-meta"><span>${esc(e.time||'')}</span><span>${esc(e.place)}</span></span></span>
+      <span class="tag">${esc(e.tag)}</span></button>`;
+  }).join('') : '<div class="card empty">Ближайших мероприятий пока нет. Добавьте их в админ-панели.</div>';
+}
+
+/* ================= РЕНДЕР: МЕРОПРИЯТИЯ ================= */
+const ICON_CAL = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+const ICON_EDIT = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>';
+const ICON_DEL = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>';
+const ICON_EYE = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>';
+const ICON_COPY = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+
+function eventCard(e){
+  const up = e.date >= todayISO();
+  return `<article class="ev-card">
+    <div class="ev-img"><img src="${e.img}" alt="${esc(e.title)}" loading="lazy" decoding="async"><span class="badge ${up?'up':'past'}">${up?'Анонс':'Прошедшее'}</span></div>
+    <div class="ev-body">
+      <span class="ev-date">${ICON_CAL}${fmtDate(e.date)}${e.time?', '+esc(e.time):''}</span>
+      <h3>${esc(e.title)}</h3>
+      <p class="ev-desc">${esc(e.desc)}</p>
+      <div class="ev-foot">
+        <span class="tag">${esc(e.tag)}</span>
+        <button class="btn btn-outline btn-sm" data-action="open-event" data-id="${e.id}">Подробнее</button>
+        <span class="card-actions admin-only">
+          <button class="btn btn-ghost btn-icon" data-action="edit-event" data-id="${e.id}" title="Изменить">${ICON_EDIT}</button>
+          <button class="btn btn-danger btn-icon" data-action="del-event" data-id="${e.id}" title="Удалить">${ICON_DEL}</button>
+        </span>
+      </div>
+    </div></article>`;
+}
+function renderEvents(){
+  const t = todayISO(), q = state.ui.search.toLowerCase();
+  let list = state.events.filter(e => !q || (e.title+' '+e.desc).toLowerCase().includes(q));
+  if(state.ui.filter==='up') list = list.filter(e=>e.date>=t);
+  if(state.ui.filter==='past') list = list.filter(e=>e.date<t);
+  const up = list.filter(e=>e.date>=t).sort((a,b)=>a.date.localeCompare(b.date));
+  const past = list.filter(e=>e.date<t).sort((a,b)=>b.date.localeCompare(a.date));
+  list = [...up, ...past];
+  $('#ev-count').textContent = 'Найдено: ' + list.length + ' ' + plural(list.length,['мероприятие','мероприятия','мероприятий']);
+  $('#ev-grid').innerHTML = list.length ? list.map(eventCard).join('') : '<div class="card empty" style="grid-column:1/-1">Ничего не найдено. Измените фильтр или запрос.</div>';
+}
+function openEventDetails(id){
+  const e = state.events.find(x=>x.id===id); if(!e) return;
+  const up = e.date >= todayISO();
+  openModal('Мероприятие', `
+    <div class="modal-img"><img src="${e.img}" alt="${esc(e.title)}"></div>
+    <div style="display:flex;gap:8px;margin-bottom:12px"><span class="tag">${esc(e.tag)}</span><span class="tag" style="background:${up?'var(--accent-soft)':'var(--bg-alt)'};color:${up?'var(--accent-2)':'var(--muted)'}">${up?'Анонс':'Прошедшее'}</span></div>
+    <h3 style="font-size:1.25rem">${esc(e.title)}</h3>
+    <div class="meta-row">${ICON_CAL}<span>${fmtDate(e.date)}${e.time?', '+esc(e.time):''}</span></div>
+    <div class="meta-row"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>${esc(e.place)}</span></div>
+    <p style="color:var(--muted);font-size:.92rem">${esc(e.desc)}</p>
+    <div class="modal-foot">
+      <button class="btn btn-outline btn-sm admin-only" data-action="edit-event" data-id="${e.id}">${ICON_EDIT} Изменить</button>
+      <button class="btn btn-primary btn-sm" data-action="close-modal">Закрыть</button>
+    </div>`, true);
+}
+
+/* ================= ФОРМА МЕРОПРИЯТИЯ ================= */
+function openEventForm(id){
+  const e = id ? state.events.find(x=>x.id===id) : null;
+  modalImg = e ? e.img : '';
+  openModal(e?'Изменить мероприятие':'Новое мероприятие', `
+    <form id="event-form" data-id="${e?e.id:''}" novalidate>
+      <div class="field"><label for="ef-title">Название</label><input id="ef-title" type="text" maxlength="120" value="${esc(e?.title||'')}"><small class="f-err"></small></div>
+      <div class="form-row">
+        <div class="field"><label for="ef-date">Дата</label><input id="ef-date" type="date" value="${e?e.date:''}"><small class="f-err"></small></div>
+        <div class="field"><label for="ef-time">Время</label><input id="ef-time" type="time" value="${esc(e?.time||'')}"><small class="f-err"></small></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="ef-place">Место</label><input id="ef-place" type="text" maxlength="90" value="${esc(e?.place||'')}"><small class="f-err"></small></div>
+        <div class="field"><label for="ef-tag">Категория</label><select id="ef-tag">${TAGS.map(t=>`<option${e?.tag===t?' selected':''}>${t}</option>`).join('')}</select><small class="f-err"></small></div>
+      </div>
+      <div class="field"><label for="ef-desc">Описание</label><textarea id="ef-desc" maxlength="600">${esc(e?.desc||'')}</textarea><small class="f-err"></small></div>
+      <div class="field"><label>Изображение</label>
+        <div class="img-up">
+          <span class="img-prev"><img id="ef-prev" src="${modalImg||phEvent('Фото',0)}" alt="Превью"></span>
+          <div>
+            <label class="file-label">Загрузить фото<input type="file" id="ef-img" data-action="img-file" accept="image/png,image/jpeg,image/webp"></label>
+            <div style="margin-top:6px"><button type="button" class="btn btn-ghost btn-sm" data-action="img-clear">Убрать фото</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot"><button type="button" class="btn btn-ghost" data-action="close-modal">Отмена</button><button class="btn btn-accent" type="submit">${e?'Сохранить изменения':'Добавить'}</button></div>
+    </form>`);
+}
+function submitEventForm(form){
+  const id = form.dataset.id;
+  const title = $('#ef-title').value.trim(), date = $('#ef-date').value;
+  let ok = mark($('#ef-title'), title?'':'Укажите название');
+  ok = mark($('#ef-date'), date?'':'Укажите дату') && ok;
+  if(!ok) return;
+  const tag = $('#ef-tag').value;
+  const data = {
+    title, date, time: $('#ef-time').value,
+    place: $('#ef-place').value.trim() || 'Уточняется',
+    tag, desc: $('#ef-desc').value.trim(),
+    img: modalImg || phEvent(tag, state.events.length)
+  };
+  if(id){
+    const i = state.events.findIndex(e=>e.id===id);
+    if(i>-1) state.events[i] = normEvent({...state.events[i], ...data});
+    toast('Мероприятие обновлено');
+  } else {
+    state.events.push(normEvent({id:uid(), ...data}));
+    toast('Мероприятие добавлено');
+  }
+  saveEvents(); closeModal(); renderAfisha(); renderEvents(); renderAdminTables();
+}
+
+/* ================= РЕНДЕР: СПЕЦИАЛИСТЫ ================= */
+function renderTeam(){
+  $('#team-grid').innerHTML = state.team.length ? state.team.map(t=>`
+    <article class="tm-card">
+      <span class="tm-actions admin-only">
+        <button class="btn btn-ghost btn-icon" data-action="edit-team" data-id="${t.id}" title="Изменить">${ICON_EDIT}</button>
+        <button class="btn btn-danger btn-icon" data-action="del-team" data-id="${t.id}" title="Удалить">${ICON_DEL}</button>
+      </span>
+      <span class="tm-photo"><img src="${t.img}" alt="Фото: ${esc(t.name)}" width="104" height="104" loading="lazy" decoding="async"></span>
+      ${t.leader?'<span class="tm-lead">Руководитель</span>':''}
+      <h3>${esc(t.name)}</h3>
+      <span class="tm-age">${t.age} ${ageWord(t.age)}</span>
+      <p class="tm-role">${esc(t.role)}</p>
+      <p class="tm-dept">${esc(t.dept||'')}</p>
+      <div class="tm-foot">
+        <button class="btn btn-outline btn-sm" data-action="open-team" data-id="${t.id}">Профиль</button>
+        ${t.leader?`<a class="btn btn-max btn-sm" href="${esc(CONFIG.maxChannelUrl)}" target="_blank" rel="noopener">Написать в MAX</a>`:''}
+      </div>
+    </article>`).join('') : '<div class="card empty" style="grid-column:1/-1">Список специалистов пуст. Добавьте анкеты в админ-панели.</div>';
+}
+function openTeamDetails(id){
+  const t = state.team.find(x=>x.id===id); if(!t) return;
+  openModal('Профиль специалиста', `
+    <div class="pd-head">
+      <span class="pd-photo"><img src="${t.img}" alt="Фото: ${esc(t.name)}" width="132" height="132"></span>
+      ${t.leader?'<span class="tm-lead">Руководитель движения</span>':''}
+      <h3>${esc(t.name)}</h3>
+      <span class="tm-age">${t.age} ${ageWord(t.age)}</span>
+    </div>
+    <dl class="dl">
+      <dt>Должность</dt><dd>${esc(t.role)}</dd>
+      <dt>Подразделение</dt><dd>${esc(t.dept||'—')}</dd>
+      <dt>В движении</dt><dd>Участник Актива молодежи ППК «ВСК»</dd>
+    </dl>
+    <div class="modal-foot">
+      ${t.leader?`<a class="btn btn-max btn-sm" href="${esc(CONFIG.maxChannelUrl)}" target="_blank" rel="noopener">Написать в MAX</a>`:''}
+      <button class="btn btn-outline btn-sm admin-only" data-action="edit-team" data-id="${t.id}">${ICON_EDIT} Изменить</button>
+      <button class="btn btn-primary btn-sm" data-action="close-modal">Закрыть</button>
+    </div>`);
+}
+function openTeamForm(id){
+  const t = id ? state.team.find(x=>x.id===id) : null;
+  modalImg = t ? t.img : '';
+  openModal(t?'Изменить анкету':'Новый специалист', `
+    <form id="team-form" data-id="${t?t.id:''}" novalidate>
+      <div class="field"><label for="tf-name">ФИО</label><input id="tf-name" type="text" maxlength="90" value="${esc(t?.name||'')}"><small class="f-err"></small></div>
+      <div class="form-row">
+        <div class="field"><label for="tf-age">Возраст (полных лет)</label><input id="tf-age" type="number" min="16" max="60" value="${t?t.age:''}"><small class="f-err"></small></div>
+        <div class="field"><label for="tf-dept">Подразделение</label><input id="tf-dept" type="text" maxlength="90" value="${esc(t?.dept||'')}"><small class="f-err"></small></div>
+      </div>
+      <div class="field"><label for="tf-role">Должность</label><input id="tf-role" type="text" maxlength="90" value="${esc(t?.role||'')}"><small class="f-err"></small></div>
+      <label class="consent"><input type="checkbox" id="tf-leader"${t?.leader?' checked':''}><span>Руководитель движения: показывать бейдж и кнопку «Написать в MAX» на карточке.</span></label>
+      <div class="field"><label>Фото</label>
+        <div class="img-up">
+          <span class="img-prev round"><img id="tf-prev" src="${modalImg||phAvatar('Новый Специалист')}" alt="Превью"></span>
+          <div>
+            <label class="file-label">Загрузить фото<input type="file" id="tf-img" data-action="img-file" accept="image/png,image/jpeg,image/webp"></label>
+            <div style="margin-top:6px"><button type="button" class="btn btn-ghost btn-sm" data-action="img-clear">Убрать фото</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot"><button type="button" class="btn btn-ghost" data-action="close-modal">Отмена</button><button class="btn btn-accent" type="submit">${t?'Сохранить изменения':'Добавить'}</button></div>
+    </form>`);
+}
+function submitTeamForm(form){
+  const id = form.dataset.id;
+  const name = $('#tf-name').value.trim(), role = $('#tf-role').value.trim();
+  const age = parseInt($('#tf-age').value,10);
+  let ok = mark($('#tf-name'), name?'':'Укажите ФИО');
+  ok = mark($('#tf-role'), role?'':'Укажите должность') && ok;
+  ok = mark($('#tf-age'), (age>=16&&age<=60)?'':'Возраст от 16 до 60') && ok;
+  if(!ok) return;
+  const data = {name, role, age, dept: $('#tf-dept').value.trim(), leader: $('#tf-leader').checked, img: modalImg || phAvatar(name)};
+  if(id){
+    const i = state.team.findIndex(t=>t.id===id);
+    if(i>-1) state.team[i] = normPerson({...state.team[i], ...data});
+    toast('Анкета обновлена');
+  } else {
+    state.team.push(normPerson({id:uid(), ...data}));
+    toast('Специалист добавлен');
+  }
+  saveTeam(); closeModal(); renderTeam(); renderAdminTables();
+}
+
+/* ================= АДМИН-ТАБЛИЦЫ ================= */
+function renderAdminTables(){
+  const t = todayISO(), adm = state.ui.adm;
+  const evQ = adm.evQ.toLowerCase();
+  let evs = state.events.filter(e=>!evQ || (e.title+' '+e.tag+' '+e.place).toLowerCase().includes(evQ));
+  if(adm.evSort==='date-desc') evs.sort((a,b)=>b.date.localeCompare(a.date));
+  else if(adm.evSort==='date-asc') evs.sort((a,b)=>a.date.localeCompare(b.date));
+  else evs.sort((a,b)=>a.title.localeCompare(b.title,'ru'));
+  $('#adm-ev-count').textContent = `Показано ${evs.length} из ${state.events.length}`;
+  $('#adm-ev-body').innerHTML = evs.map(e=>`<tr>
+    <td><img class="t-thumb" src="${e.img}" alt="" loading="lazy"></td>
+    <td><span class="t-title">${esc(e.title)}</span><br><span class="t-sub">${esc(e.tag)} · ${esc(e.place)}</span></td>
+    <td>${fmtDate(e.date)}</td>
+    <td><span class="tag" style="background:${e.date>=t?'var(--accent-soft)':'var(--bg-alt)'};color:${e.date>=t?'var(--accent-2)':'var(--muted)'}">${e.date>=t?'Анонс':'Архив'}</span></td>
+    <td><span class="t-actions">
+      <button class="btn btn-outline btn-icon" data-action="dup-event" data-id="${e.id}" title="Дублировать">${ICON_COPY}</button>
+      <button class="btn btn-outline btn-icon" data-action="edit-event" data-id="${e.id}" title="Изменить">${ICON_EDIT}</button>
+      <button class="btn btn-danger btn-icon" data-action="del-event" data-id="${e.id}" title="Удалить">${ICON_DEL}</button>
+    </span></td>
+  </tr>`).join('') || `<tr><td colspan="5" class="empty">${state.events.length?'Ничего не найдено по запросу.':'Мероприятий нет — добавьте первое.'}</td></tr>`;
+
+  const tmQ = adm.tmQ.toLowerCase();
+  const tms = state.team.filter(p=>!tmQ || (p.name+' '+p.role+' '+(p.dept||'')).toLowerCase().includes(tmQ));
+  $('#adm-tm-count').textContent = `Показано ${tms.length} из ${state.team.length}`;
+  $('#adm-team-body').innerHTML = tms.map(p=>`<tr>
+    <td><img class="t-thumb round" src="${p.img}" alt="" loading="lazy"></td>
+    <td><span class="t-title">${esc(p.name)}</span>${p.leader?' <span class="tm-lead">Рук.</span>':''}<br><span class="t-sub">${esc(p.dept||'')}</span></td>
+    <td>${p.age} ${ageWord(p.age)}</td>
+    <td>${esc(p.role)}</td>
+    <td><span class="t-actions">
+      <button class="btn btn-outline btn-icon" data-action="dup-team" data-id="${p.id}" title="Дублировать">${ICON_COPY}</button>
+      <button class="btn btn-outline btn-icon" data-action="edit-team" data-id="${p.id}" title="Изменить">${ICON_EDIT}</button>
+      <button class="btn btn-danger btn-icon" data-action="del-team" data-id="${p.id}" title="Удалить">${ICON_DEL}</button>
+    </span></td>
+  </tr>`).join('') || `<tr><td colspan="5" class="empty">${state.team.length?'Ничего не найдено по запросу.':'Список пуст — добавьте специалиста.'}</td></tr>`;
+
+  const apps = state.apps.filter(a=>adm.appFilter==='all' || a.status===adm.appFilter);
+  $('#adm-apps-count').textContent = `Показано ${apps.length} из ${state.apps.length}`;
+  $('#apps-empty').hidden = state.apps.length>0;
+  $('#adm-apps-body').innerHTML = apps.map(a=>`<tr>
+    <td><span class="t-sub">${new Date(a.createdAt).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',year:'2-digit',hour:'2-digit',minute:'2-digit'})}</span></td>
+    <td><span class="t-title">${esc(a.name)}</span><br><span class="t-sub">${esc(a.phone)} · ${esc(a.email)}</span></td>
+    <td>${esc(a.dir)}</td>
+    <td><select class="status-sel" data-action="app-status" data-id="${a.id}" aria-label="Статус заявки">${['Новая','В работе','Закрыта'].map(s=>`<option${a.status===s?' selected':''}>${s}</option>`).join('')}</select></td>
+    <td><span class="t-actions"><button class="btn btn-outline btn-icon" data-action="app-view" data-id="${a.id}" title="Открыть">${ICON_EYE}</button><button class="btn btn-danger btn-icon" data-action="app-del" data-id="${a.id}" title="Удалить">${ICON_DEL}</button></span></td>
+  </tr>`).join('') || (state.apps.length?'<tr><td colspan="5" class="empty">Нет заявок с таким статусом.</td></tr>':'');
+
+  const n = state.apps.filter(a=>a.status==='Новая').length;
+  const b = $('#apps-badge'); b.hidden = !n; b.textContent = n;
+  $('#st-ev').textContent = state.events.filter(e=>e.date>=t).length;
+  $('#st-tm').textContent = state.team.length;
+  $('#st-app').textContent = n;
+}
+function openAppDetails(id){
+  const a = state.apps.find(x=>x.id===id); if(!a) return;
+  openModal('Заявка на стажировку', `
+    <dl class="dl">
+      <dt>ФИО</dt><dd>${esc(a.name)}</dd>
+      <dt>Телефон</dt><dd><a href="tel:${esc(a.phone)}">${esc(a.phone)}</a></dd>
+      <dt>Email</dt><dd><a href="mailto:${esc(a.email)}">${esc(a.email)}</a></dd>
+      <dt>Вуз, курс</dt><dd>${esc(a.edu)}</dd>
+      <dt>Направление</dt><dd>${esc(a.dir)}</dd>
+      <dt>Период</dt><dd>${esc(a.period)}</dd>
+      <dt>О себе</dt><dd>${esc(a.about||'—')}</dd>
+      <dt>Статус</dt><dd>${esc(a.status)}</dd>
+      <dt>Создана</dt><dd>${new Date(a.createdAt).toLocaleString('ru-RU')}</dd>
+    </dl>
+    <div class="modal-foot">
+      <a class="btn btn-outline btn-sm" href="mailto:${esc(a.email)}?subject=${encodeURIComponent('Стажировка в ППК «ВСК» — ваша заявка')}">Ответить по email</a>
+      <a class="btn btn-max btn-sm" href="${esc(CONFIG.maxChannelUrl)}" target="_blank" rel="noopener">Связаться в MAX</a>
+      <button class="btn btn-danger btn-sm" data-action="app-del" data-id="${a.id}">Удалить</button>
+      <button class="btn btn-primary btn-sm" data-action="close-modal">Закрыть</button>
+    </div>`);
+}
+
+/* ================= ЗАЯВКА ================= */
+function submitInternForm(){
+  const name=$('#in-name'), phone=$('#in-phone'), email=$('#in-email'), edu=$('#in-edu'), dir=$('#in-dir');
+  let ok = mark(name, name.value.trim().split(/\s+/).length>=2?'':'Укажите ФИО полностью');
+  ok = mark(phone, phone.value.replace(/\D/g,'').length>=6?'':'Укажите корректный телефон') && ok;
+  ok = mark(email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())?'':'Укажите корректный email') && ok;
+  ok = mark(edu, edu.value.trim()?'':'Укажите вуз и курс') && ok;
+  ok = mark(dir, dir.value?'':'Выберите направление') && ok;
+  const consent = $('#in-consent').checked;
+  $('#consent-err').textContent = consent?'':'Необходимо согласие на обработку данных';
+  if(!ok || !consent){ toast('Проверьте поля формы','error'); return; }
+  const app = normApp({id:uid(), createdAt:new Date().toISOString(), name:name.value.trim(), phone:phone.value.trim(), email:email.value.trim(), edu:edu.value.trim(), dir:dir.value, period:$('#in-period').value, about:$('#in-about').value.trim(), status:'Новая'});
+  state.apps.unshift(app); saveApps(); renderAdminTables();
+  const body = ['Заявка на стажировку — Актив молодежи ППК «ВСК»','', 'ФИО: '+app.name,'Телефон: '+app.phone,'Email: '+app.email,'Вуз/курс: '+app.edu,'Направление: '+app.dir,'Период: '+app.period,'О себе: '+(app.about||'—')].join('\n');
+  $('#succ-mail').href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Заявка на стажировку — '+app.name)}&body=${encodeURIComponent(body)}`;
+  $('#succ-text').textContent = `Заявка №${app.id.slice(-5).toUpperCase()} сохранена и передана в админ-панель. Направление: ${app.dir}.`;
+  $('#intern-form').hidden = true; $('#intern-success').hidden = false;
+  toast('Анкета принята. Заявка доступна администратору.');
+}
+
+/* ================= ЭКСПОРТ / ИМПОРТ ================= */
+function exportCSV(){
+  if(!state.apps.length){ toast('Заявок нет','error'); return; }
+  const head = ['Дата','ФИО','Телефон','Email','Вуз/курс','Направление','Период','О себе','Статус'];
+  const rows = state.apps.map(a=>[new Date(a.createdAt).toLocaleString('ru-RU'),a.name,a.phone,a.email,a.edu,a.dir,a.period,a.about,a.status]);
+  const csv = '\uFEFF' + [head,...rows].map(r=>r.map(c=>'"'+String(c??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  download('vsk-zayavki.csv', csv, 'text/csv;charset=utf-8');
+  toast('CSV выгружен');
+}
+function exportJSON(){
+  download('vsk-aktiv-data.json', JSON.stringify({version:5, events:state.events, team:state.team, apps:state.apps, about:state.about, seo:state.seo, settings:state.settings}, null, 2), 'application/json');
+  toast('JSON выгружен');
+}
+async function importJSON(file){
+  try{
+    const d = JSON.parse(await file.text());
+    if(!Array.isArray(d.events) || !Array.isArray(d.team)) throw 0;
+    state.events = d.events.map(normEvent);
+    state.team = d.team.map(normPerson);
+    state.apps = (Array.isArray(d.apps)?d.apps:[]).map(normApp);
+    state.about = sanitize(d.about||SEED_ABOUT);
+    if(d.seo && typeof d.seo.title==='string') state.seo = d.seo;
+    if(d.settings?.fontSize) state.settings = {fontSize: clamp(+d.settings.fontSize||16,14,20)};
+    saveEvents(); saveTeam(); saveApps();
+    store.set(K.about,state.about); store.set(K.seo,state.seo); store.set(K.settings,state.settings);
+    renderAll(); toast('Данные импортированы');
+  }catch{ toast('Некорректный файл JSON','error'); }
+}
+
+/* ================= ОБЩИЙ РЕНДЕР ================= */
+function renderAll(){
+  applyAbout(); applySeo(); applyFont();
+  renderAfisha(); renderEvents(); renderTeam(); renderAdminTables();
+  if(document.activeElement !== $('#wysiwyg')) $('#wysiwyg').innerHTML = sanitize(state.about);
+  refreshAdminUI();
+}
+
+/* ================= ДЕЛЕГИРОВАНИЕ ================= */
+const ADMIN_ACTIONS = ['add-event','edit-event','del-event','dup-event','add-team','edit-team','del-team','dup-team','app-del','app-view','reset-demo','save-about','apply-seo','export-csv','export-json','import-json','undo','font-step','wcmd'];
+
+/* ================= ИНИЦИАЛИЗАЦИЯ (защищённая) ================= */
+try{
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-action]');
+    if(!el) return;
+    const a = el.dataset.action, id = el.dataset.id;
+    if(a==='cal-clear') e.preventDefault();
+    if(ADMIN_ACTIONS.includes(a) && !isAdmin()){ toast('Требуется вход администратора','error'); return; }
+    switch(a){
+      case 'nav-toggle': {
+        const h = $('#site-header'); h.classList.toggle('nav-open');
+        el.setAttribute('aria-expanded', String(h.classList.contains('nav-open'))); break;
+      }
+      case 'close-modal': { closeModal(); break; }
+      case 'open-event': { openEventDetails(id); break; }
+      case 'open-team': { openTeamDetails(id); break; }
+      case 'add-event': { openEventForm(); break; }
+      case 'edit-event': { openEventForm(id); break; }
+      case 'dup-event': {
+        const e0 = state.events.find(x=>x.id===id); if(!e0) break;
+        state.events.push(normEvent({...e0, id:uid(), title:e0.title+' (копия)'}));
+        saveEvents(); renderAfisha(); renderEvents(); renderAdminTables(); toast('Мероприятие продублировано'); break;
+      }
+      case 'del-event': {
+        const i = state.events.findIndex(x=>x.id===id); if(i<0) break;
+        const [ev] = state.events.splice(i,1);
+        stashDelete('event', ev, i); saveEvents(); closeModal();
+        renderAfisha(); renderEvents(); renderAdminTables();
+        undoToast = toast(`Удалено: «${ev.title}»`, 'ok', {label:'Вернуть', action:'undo'}); break;
+      }
+      case 'add-team': { openTeamForm(); break; }
+      case 'edit-team': { openTeamForm(id); break; }
+      case 'dup-team': {
+        const p0 = state.team.find(x=>x.id===id); if(!p0) break;
+        state.team.push(normPerson({...p0, id:uid(), leader:false}));
+        saveTeam(); renderTeam(); renderAdminTables(); toast('Анкета продублирована'); break;
+      }
+      case 'del-team': {
+        const i = state.team.findIndex(x=>x.id===id); if(i<0) break;
+        const [p] = state.team.splice(i,1);
+        stashDelete('team', p, i); saveTeam();
+        renderTeam(); renderAdminTables();
+        undoToast = toast(`Удалено: «${p.name}»`, 'ok', {label:'Вернуть', action:'undo'}); break;
+      }
+      case 'cal-prev': { const c=state.ui.cal; c.m--; if(c.m<0){c.m=11;c.y--;} renderAfisha(); break; }
+      case 'cal-next': { const c=state.ui.cal; c.m++; if(c.m>11){c.m=0;c.y++;} renderAfisha(); break; }
+      case 'cal-today': { const d=new Date(); state.ui.cal={y:d.getFullYear(),m:d.getMonth(),sel:null}; renderAfisha(); break; }
+      case 'cal-day': { const c=state.ui.cal; c.sel = c.sel===el.dataset.date?null:el.dataset.date; renderAfisha(); break; }
+      case 'cal-clear': { state.ui.cal.sel=null; renderAfisha(); break; }
+      case 'ev-filter': {
+        state.ui.filter = el.dataset.filter;
+        $$('.filters button').forEach(b=>b.classList.toggle('active', b===el));
+        renderEvents(); break;
+      }
+      case 'admin-tab': {
+        $$('.adm-tab').forEach(b=>b.classList.toggle('active', b===el));
+        ['events','team','apps','content','settings'].forEach(t=>{ $('#adm-'+t).hidden = t!==el.dataset.tab; });
+        break;
+      }
+      case 'app-view': { openAppDetails(id); break; }
+      case 'app-del': {
+        const i = state.apps.findIndex(x=>x.id===id); if(i<0) break;
+        const [ap] = state.apps.splice(i,1);
+        stashDelete('app', ap, i); saveApps(); closeModal(); renderAdminTables();
+        undoToast = toast(`Заявка удалена (${ap.name})`, 'ok', {label:'Вернуть', action:'undo'}); break;
+      }
+      case 'undo': { restoreDeleted(); el.closest('.toast')?.remove(); undoToast=null; break; }
+      case 'export-csv': { exportCSV(); break; }
+      case 'export-json': { exportJSON(); break; }
+      case 'import-json': { $('#import-file').click(); break; }
+      case 'reset-demo': {
+        if(confirm('Сбросить все данные к демонстрационным? Заявки будут удалены.')){
+          Object.values(K).forEach(k=>sDel(k)); location.reload();
+        } break;
+      }
+      case 'wcmd': {
+        const cmd = el.dataset.cmd;
+        if(cmd.startsWith('block:')) document.execCommand('formatBlock', false, cmd.slice(6));
+        else document.execCommand(cmd, false, null);
+        $('#wysiwyg').focus(); break;
+      }
+      case 'save-about': {
+        state.about = sanitize($('#wysiwyg').innerHTML);
+        store.set(K.about, state.about); applyAbout(); toast('Текст «О движении» сохранён'); break;
+      }
+      case 'apply-seo': {
+        const t = $('#seo-title').value.trim();
+        if(!mark($('#seo-title'), t?'':'Укажите title')) break;
+        state.seo = {title:t, desc:$('#seo-desc').value.trim()};
+        store.set(K.seo, state.seo); applySeo(); toast('SEO-теги применены'); break;
+      }
+      case 'font-step': {
+        state.settings.fontSize = clamp((+state.settings.fontSize||16) + (+el.dataset.d||0), 14, 20);
+        store.set(K.settings, state.settings); applyFont(); break;
+      }
+      case 'img-clear': {
+        modalImg='';
+        const p = $('#ef-prev')||$('#tf-prev');
+        if(p) p.src = $('#ef-prev') ? phEvent('Фото',0) : phAvatar('Новый Специалист');
+        break;
+      }
+      case 'intern-again': {
+        $('#intern-form').reset(); $('#intern-form').hidden=false; $('#intern-success').hidden=true;
+        $$('#intern-form .invalid').forEach(i=>mark(i,'')); $('#consent-err').textContent=''; break;
+      }
+    }
+  });
+  document.addEventListener('change', async e => {
+    const el = e.target;
+    if(el.classList?.contains('invalid')) mark(el,'');
+    if(el.id==='in-consent' && el.checked) $('#consent-err').textContent='';
+    if(el.dataset.action==='app-status'){
+      if(!isAdmin()) return;
+      const a = state.apps.find(x=>x.id===el.dataset.id);
+      if(a){ a.status = el.value; saveApps(); renderAdminTables(); document.querySelector(`select[data-id="${a.id}"]`)?.focus(); }
+    }
+    if(el.dataset.action==='img-file'){
+      try{
+        const img = await processImage(el.files[0]);
+        if(img){ modalImg = img; const p = $('#ef-prev')||$('#tf-prev'); if(p) p.src = img; }
+      }catch{ toast('Не удалось обработать изображение','error'); }
+      el.value='';
+    }
+    if(el.id==='import-file'){ if(el.files[0]) importJSON(el.files[0]); el.value=''; }
+    if(el.id==='adm-ev-sort'){ state.ui.adm.evSort = el.value; renderAdminTables(); }
+    if(el.id==='adm-apps-filter'){ state.ui.adm.appFilter = el.value; renderAdminTables(); }
+  });
+  document.addEventListener('input', e => {
+    const el = e.target;
+    if(el.classList?.contains('invalid')) mark(el,'');
+    if(el.id==='ev-search'){ state.ui.search = el.value; renderEvents(); }
+    if(el.id==='adm-ev-search'){ state.ui.adm.evQ = el.value; renderAdminTables(); }
+    if(el.id==='adm-tm-search'){ state.ui.adm.tmQ = el.value; renderAdminTables(); }
+    if(el.id==='font-range'){
+      state.settings.fontSize = +el.value;
+      store.set(K.settings, state.settings); applyFont();
+    }
+  });
+  document.addEventListener('submit', e => {
+    if(e.target.id === 'login-form') return; // вход обрабатывается inline-обработчиком
+    e.preventDefault();
+    switch(e.target.id){
+      case 'intern-form': { submitInternForm(); break; }
+      case 'event-form': { submitEventForm(e.target); break; }
+      case 'team-form': { submitTeamForm(e.target); break; }
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key==='Escape'){ closeModal(); $('#site-header').classList.remove('nav-open'); }
+  });
+  $('#wysiwyg-bar').addEventListener('mousedown', e => e.preventDefault());
+  $$('.site-nav a').forEach(a => a.addEventListener('click', ()=>$('#site-header').classList.remove('nav-open')));
+
+  addEventListener('scroll', ()=>$('#site-header').classList.toggle('scrolled', scrollY>8), {passive:true});
+  const navLinks = $$('.site-nav a');
+  const spy = new IntersectionObserver(es=>{
+    es.forEach(en=>{
+      if(en.isIntersecting){
+        navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+en.target.id));
+      }
+    });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  ['about','afisha','events','team','internship','contacts'].forEach(id=>{ const s=document.getElementById(id); if(s) spy.observe(s); });
+  const rev = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); rev.unobserve(en.target); } }),{threshold:.1});
+  $$('.reveal').forEach(el=>rev.observe(el));
+
+  $$('.max-link').forEach(a=>a.href = CONFIG.maxChannelUrl);
+  $('#ct-addr').textContent = CONFIG.address;
+  $('#ct-phone').textContent = CONFIG.phone; $('#ct-phone').href = 'tel:'+CONFIG.phoneHref;
+  $('#ct-mail').textContent = CONFIG.email; $('#ct-mail').href = 'mailto:'+CONFIG.email;
+  $('#year').textContent = new Date().getFullYear();
+  $('#dir-list').innerHTML = DIRS.map(d=>`<div class="dir-item"><b>${esc(d.name)}</b><span class="dir-slots">${d.slots} ${plural(d.slots,['место','места','мест'])}</span></div>`).join('');
+  $('#in-dir').innerHTML = '<option value="" disabled selected>Выберите направление</option>' + DIRS.map(d=>`<option>${esc(d.name)}</option>`).join('');
+  renderAll();
+  window.__vskReady = true;
+}catch(ex){ vskFatal(ex); }
+</script>
+<script>
+/* Watchdog: если основной скрипт не инициализировался — показать баннер,
+   при этом вход в админку продолжает работать через inline-обработчики. */
+setTimeout(function(){
+  if(!window.__vskReady){
+    var b = document.getElementById('fatal');
+    if(b){
+      b.hidden = false;
+      var m = b.querySelector('.fatal-msg');
+      if(m && !m.textContent) m.textContent = 'Скрипт сайта не запустился полностью. Вход работает в аварийном режиме; сбросьте данные или откройте файл в другом браузере.';
+    }
+  }
+}, 1500);
+</script>
+</body>
+</html>
